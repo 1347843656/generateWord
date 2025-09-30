@@ -281,11 +281,6 @@
         }
       },
       "Unit3": {
-        "athlete": {
-          "pos": "n.",
-          "meaning": "运动员",
-          "ipa": "ˈæθliːt"
-        },
         "master": {
           "pos": "v.",
           "meaning": "精通，掌握",

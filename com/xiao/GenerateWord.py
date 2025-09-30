@@ -27,7 +27,7 @@ os.makedirs(base_dir, exist_ok=True)
 # --------------------------
 # 读取 JSON 数据
 # --------------------------
-with open(json_path, "r", encoding="utf-8") as f:
+with open(json_path, "r", encoding="utf-8-sig") as f:
     words_data = json.load(f)
 
 
@@ -82,7 +82,7 @@ def generate_unit_mp3_lrc(words_info, unit_path, unit_name):
     mp3_path = os.path.join(unit_path, f"{unit_name}.mp3")
     lrc_path = os.path.join(unit_path, f"{unit_name}.lrc")
 
-    combined = AudioSegment.silent(duration=0)
+    combined = AudioSegment.silent(duration=4000)
     lrc_lines = []
 
     for i, (word, info) in enumerate(words_info.items()):
@@ -109,6 +109,7 @@ def generate_unit_mp3_lrc(words_info, unit_path, unit_name):
         # 生成 LRC 行
         mm, ss = divmod(i * 2, 60)
         lrc_lines.append(f"[{mm:02d}:{ss:02d}.00]{word} / {info['pos']} {info['meaning']}")
+        # lrc_lines.append(f"[{mm:02d}:{ss:02d}.00]{word} / {info['pos']} {info['meaning']} {info['ipa']}")
 
     # 导出最终音频
     if len(combined) > 0:
@@ -118,7 +119,7 @@ def generate_unit_mp3_lrc(words_info, unit_path, unit_name):
 
     # 写入 LRC
     if lrc_lines:
-        with open(lrc_path, "w", encoding="utf-8") as f:
+        with open(lrc_path, "w", encoding="utf-8-sig") as f:
             f.write("\n".join(lrc_lines))
     else:
         print(f"⚠️ 无有效字幕内容，未生成 LRC: {lrc_path}")
