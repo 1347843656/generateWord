@@ -1,0 +1,4198 @@
+{
+  "高一": {
+    "必修一": {
+      "Unit1": {
+        "teenager": {
+          "pos": "n.",
+          "meaning": "青少年",
+          "ipa": "ˈtiːneɪdʒər"
+        },
+        "senior": {
+          "pos": "adj.",
+          "meaning": "年长的",
+          "ipa": "ˈsiːniər"
+        },
+        "junior": {
+          "pos": "adj.",
+          "meaning": "年幼的；下级的",
+          "ipa": "ˈdʒuːniər"
+        },
+        "classmate": {
+          "pos": "n.",
+          "meaning": "同学",
+          "ipa": "ˈklæsmeɪt"
+        },
+        "communicate": {
+          "pos": "v.",
+          "meaning": "交流",
+          "ipa": "kəˈmjuːnɪkeɪt"
+        },
+        "friendship": {
+          "pos": "n.",
+          "meaning": "友谊",
+          "ipa": "ˈfrendʃɪp"
+        },
+        "responsible": {
+          "pos": "adj.",
+          "meaning": "负责任的",
+          "ipa": "rɪˈspɑːnsəbl"
+        },
+        "challenge": {
+          "pos": "n.",
+          "meaning": "挑战",
+          "ipa": "ˈtʃælɪndʒ"
+        },
+        "opportunity": {
+          "pos": "n.",
+          "meaning": "机会",
+          "ipa": "ˌɑːpərˈtuːnəti"
+        },
+        "teamwork": {
+          "pos": "n.",
+          "meaning": "团队合作",
+          "ipa": "ˈtiːmwɜːrk"
+        },
+        "impress": {
+          "pos": "v.",
+          "meaning": "使印象深刻",
+          "ipa": "ɪmˈpres"
+        },
+        "extra-curricular": {
+          "pos": "adj.",
+          "meaning": "课外的",
+          "ipa": "ˌekstrə kəˈrɪkjələr"
+        },
+        "activity": {
+          "pos": "n.",
+          "meaning": "活动",
+          "ipa": "ækˈtɪvəti"
+        },
+        "experience": {
+          "pos": "n.",
+          "meaning": "经历",
+          "ipa": "ɪkˈspɪriəns"
+        },
+        "graduate": {
+          "pos": "v.",
+          "meaning": "毕业",
+          "ipa": "ˈɡrædʒueɪt"
+        },
+        "advice": {
+          "pos": "n.",
+          "meaning": "建议",
+          "ipa": "ədˈvaɪs"
+        },
+        "effort": {
+          "pos": "n.",
+          "meaning": "努力",
+          "ipa": "ˈefərt"
+        },
+        "goal": {
+          "pos": "n.",
+          "meaning": "目标",
+          "ipa": "ɡoʊl"
+        },
+        "organize": {
+          "pos": "v.",
+          "meaning": "组织",
+          "ipa": "ˈɔːrɡənaɪz"
+        },
+        "confident": {
+          "pos": "adj.",
+          "meaning": "自信的",
+          "ipa": "ˈkɑːnfɪdənt"
+        },
+        "shy": {
+          "pos": "adj.",
+          "meaning": "害羞的",
+          "ipa": "ʃaɪ"
+        },
+        "improvement": {
+          "pos": "n.",
+          "meaning": "改进",
+          "ipa": "ɪmˈpruːvmənt"
+        }
+      },
+      "Unit2": {
+        "tourism": {
+          "pos": "n.",
+          "meaning": "旅游业",
+          "ipa": "ˈtʊərɪzəm"
+        },
+        "destination": {
+          "pos": "n.",
+          "meaning": "目的地",
+          "ipa": "ˌdestɪˈneɪʃn"
+        },
+        "package": {
+          "pos": "n.",
+          "meaning": "包裹；套餐",
+          "ipa": "ˈpækɪdʒ"
+        },
+        "site": {
+          "pos": "n.",
+          "meaning": "地点",
+          "ipa": "saɪt"
+        },
+        "amazing": {
+          "pos": "adj.",
+          "meaning": "令人惊叹的",
+          "ipa": "əˈmeɪzɪŋ"
+        },
+        "ancient": {
+          "pos": "adj.",
+          "meaning": "古代的",
+          "ipa": "ˈeɪnʃənt"
+        },
+        "civilization": {
+          "pos": "n.",
+          "meaning": "文明",
+          "ipa": "ˌsɪvəlaɪˈzeɪʃn"
+        },
+        "culture": {
+          "pos": "n.",
+          "meaning": "文化",
+          "ipa": "ˈkʌltʃər"
+        },
+        "kingdom": {
+          "pos": "n.",
+          "meaning": "王国",
+          "ipa": "ˈkɪŋdəm"
+        },
+        "empire": {
+          "pos": "n.",
+          "meaning": "帝国",
+          "ipa": "ˈempaɪər"
+        },
+        "wonder": {
+          "pos": "n.",
+          "meaning": "奇观",
+          "ipa": "ˈwʌndər"
+        },
+        "natural": {
+          "pos": "adj.",
+          "meaning": "自然的",
+          "ipa": "ˈnætʃərəl"
+        },
+        "volcano": {
+          "pos": "n.",
+          "meaning": "火山",
+          "ipa": "vɑːlˈkeɪnoʊ"
+        },
+        "peak": {
+          "pos": "n.",
+          "meaning": "山峰",
+          "ipa": "piːk"
+        },
+        "range": {
+          "pos": "n.",
+          "meaning": "山脉",
+          "ipa": "reɪndʒ"
+        },
+        "flow": {
+          "pos": "v.",
+          "meaning": "流动",
+          "ipa": "floʊ"
+        },
+        "delta": {
+          "pos": "n.",
+          "meaning": "三角洲",
+          "ipa": "ˈdeltə"
+        },
+        "forest": {
+          "pos": "n.",
+          "meaning": "森林",
+          "ipa": "ˈfɔːrɪst"
+        },
+        "harbour": {
+          "pos": "n.",
+          "meaning": "港口",
+          "ipa": "ˈhɑːrbər"
+        },
+        "sunlight": {
+          "pos": "n.",
+          "meaning": "阳光",
+          "ipa": "ˈsʌnlaɪt"
+        },
+        "altitude": {
+          "pos": "n.",
+          "meaning": "海拔",
+          "ipa": "ˈæltɪtuːd"
+        },
+        "hike": {
+          "pos": "v./n.",
+          "meaning": "徒步旅行",
+          "ipa": "haɪk"
+        },
+        "amuse": {
+          "pos": "v.",
+          "meaning": "使娱乐",
+          "ipa": "əˈmjuːz"
+        },
+        "ride": {
+          "pos": "n.",
+          "meaning": "骑行",
+          "ipa": "raɪd"
+        },
+        "length": {
+          "pos": "n.",
+          "meaning": "长度",
+          "ipa": "leŋθ"
+        },
+        "inch": {
+          "pos": "n.",
+          "meaning": "英寸",
+          "ipa": "ɪntʃ"
+        },
+        "extremely": {
+          "pos": "adv.",
+          "meaning": "极其",
+          "ipa": "ɪkˈstriːmli"
+        },
+        "narrow": {
+          "pos": "adj.",
+          "meaning": "狭窄的",
+          "ipa": "ˈnæroʊ"
+        },
+        "flat": {
+          "pos": "adj.",
+          "meaning": "平坦的",
+          "ipa": "flæt"
+        },
+        "slope": {
+          "pos": "n.",
+          "meaning": "斜坡",
+          "ipa": "sloʊp"
+        },
+        "border": {
+          "pos": "n.",
+          "meaning": "边界",
+          "ipa": "ˈbɔːrdər"
+        },
+        "canyon": {
+          "pos": "n.",
+          "meaning": "峡谷",
+          "ipa": "ˈkænjən"
+        },
+        "depth": {
+          "pos": "n.",
+          "meaning": "深度",
+          "ipa": "depθ"
+        }
+      },
+      "Unit3": {
+        "athlete": {
+          "pos": "n.",
+          "meaning": "运动员",
+          "ipa": "ˈæθliːt"
+        },
+        "master": {
+          "pos": "v.",
+          "meaning": "精通，掌握",
+          "ipa": "ˈmæstər"
+        },
+        "work out": {
+          "pos": "phr. v.",
+          "meaning": "锻炼",
+          "ipa": "wɜːrk aʊt"
+        },
+        "gym": {
+          "pos": "n.",
+          "meaning": "健身房",
+          "ipa": "dʒɪm"
+        },
+        "event": {
+          "pos": "n.",
+          "meaning": "比赛项目",
+          "ipa": "ɪˈvent"
+        },
+        "champion": {
+          "pos": "n.",
+          "meaning": "冠军",
+          "ipa": "ˈtʃæmpiən"
+        },
+        "determination": {
+          "pos": "n.",
+          "meaning": "决心",
+          "ipa": "dɪˌtɜːrmɪˈneɪʃn"
+        },
+        "strength": {
+          "pos": "n.",
+          "meaning": "力量",
+          "ipa": "streŋθ"
+        },
+        "diet": {
+          "pos": "n.",
+          "meaning": "饮食",
+          "ipa": "ˈdaɪət"
+        },
+        "injury": {
+          "pos": "n.",
+          "meaning": "受伤",
+          "ipa": "ˈɪndʒəri"
+        },
+        "training": {
+          "pos": "n.",
+          "meaning": "训练",
+          "ipa": "ˈtreɪnɪŋ"
+        },
+        "technique": {
+          "pos": "n.",
+          "meaning": "技巧",
+          "ipa": "tekˈniːk"
+        },
+        "skill": {
+          "pos": "n.",
+          "meaning": "技能",
+          "ipa": "skɪl"
+        },
+        "performance": {
+          "pos": "n.",
+          "meaning": "表现",
+          "ipa": "pərˈfɔːrməns"
+        },
+        "score": {
+          "pos": "v.",
+          "meaning": "得分",
+          "ipa": "skɔːr"
+        },
+        "kick": {
+          "pos": "v.",
+          "meaning": "踢",
+          "ipa": "kɪk"
+        },
+        "pass": {
+          "pos": "v.",
+          "meaning": "传球",
+          "ipa": "pæs"
+        },
+        "beat": {
+          "pos": "v.",
+          "meaning": "击败",
+          "ipa": "biːt"
+        },
+        "compete": {
+          "pos": "v.",
+          "meaning": "竞争",
+          "ipa": "kəmˈpiːt"
+        },
+        "competition": {
+          "pos": "n.",
+          "meaning": "比赛",
+          "ipa": "ˌkɑːmpəˈtɪʃn"
+        },
+        "athlete": {
+          "pos": "n.",
+          "meaning": "运动员",
+          "ipa": "ˈæθliːt"
+        },
+        "professional": {
+          "pos": "adj.",
+          "meaning": "职业的",
+          "ipa": "prəˈfeʃənl"
+        },
+        "amateur": {
+          "pos": "n.",
+          "meaning": "业余爱好者",
+          "ipa": "ˈæmətər"
+        },
+        "fitness": {
+          "pos": "n.",
+          "meaning": "健康",
+          "ipa": "ˈfɪtnəs"
+        },
+        "energy": {
+          "pos": "n.",
+          "meaning": "能量",
+          "ipa": "ˈenərdʒi"
+        },
+        "energetic": {
+          "pos": "adj.",
+          "meaning": "精力充沛的",
+          "ipa": "ˌenərˈdʒetɪk"
+        },
+        "positive": {
+          "pos": "adj.",
+          "meaning": "积极的",
+          "ipa": "ˈpɑːzətɪv"
+        },
+        "negative": {
+          "pos": "adj.",
+          "meaning": "消极的",
+          "ipa": "ˈneɡətɪv"
+        },
+        "attitude": {
+          "pos": "n.",
+          "meaning": "态度",
+          "ipa": "ˈætɪtuːd"
+        },
+        "coach": {
+          "pos": "n.",
+          "meaning": "教练",
+          "ipa": "koʊtʃ"
+        }
+      },
+      "Unit4": {
+        "earthquake": {
+          "pos": "n.",
+          "meaning": "地震",
+          "ipa": "ˈɜːrθkweɪk"
+        },
+        "typhoon": {
+          "pos": "n.",
+          "meaning": "台风",
+          "ipa": "taɪˈfuːn"
+        },
+        "flood": {
+          "pos": "n.",
+          "meaning": "洪水",
+          "ipa": "flʌd"
+        },
+        "rescue": {
+          "pos": "v./n.",
+          "meaning": "营救",
+          "ipa": "ˈreskjuː"
+        },
+        "survive": {
+          "pos": "v.",
+          "meaning": "幸存",
+          "ipa": "sərˈvaɪv"
+        },
+        "damage": {
+          "pos": "n./v.",
+          "meaning": "损坏",
+          "ipa": "ˈdæmɪdʒ"
+        },
+        "shelter": {
+          "pos": "n.",
+          "meaning": "避难所",
+          "ipa": "ˈʃeltər"
+        },
+        "emergency": {
+          "pos": "n.",
+          "meaning": "紧急情况",
+          "ipa": "ɪˈmɜːrdʒənsi"
+        },
+        "evacuate": {
+          "pos": "v.",
+          "meaning": "疏散",
+          "ipa": "ɪˈvækjueɪt"
+        },
+        "aftershock": {
+          "pos": "n.",
+          "meaning": "余震",
+          "ipa": "ˈæftərʃɑːk"
+        },
+        "landslide": {
+          "pos": "n.",
+          "meaning": "山体滑坡",
+          "ipa": "ˈlændslaɪd"
+        },
+        "tsunami": {
+          "pos": "n.",
+          "meaning": "海啸",
+          "ipa": "tsuːˈnɑːmi"
+        },
+        "wildfire": {
+          "pos": "n.",
+          "meaning": "野火",
+          "ipa": "ˈwaɪldfaɪər"
+        },
+        "survivor": {
+          "pos": "n.",
+          "meaning": "幸存者",
+          "ipa": "sərˈvaɪvər"
+        },
+        "crack": {
+          "pos": "n.",
+          "meaning": "裂缝",
+          "ipa": "kræk"
+        },
+        "trap": {
+          "pos": "v.",
+          "meaning": "使陷入困境",
+          "ipa": "træp"
+        },
+        "bury": {
+          "pos": "v.",
+          "meaning": "埋葬",
+          "ipa": "ˈberi"
+        },
+        "destroy": {
+          "pos": "v.",
+          "meaning": "摧毁",
+          "ipa": "dɪˈstrɔɪ"
+        },
+        "brick": {
+          "pos": "n.",
+          "meaning": "砖",
+          "ipa": "brɪk"
+        },
+        "metal": {
+          "pos": "n.",
+          "meaning": "金属",
+          "ipa": "ˈmetl"
+        },
+        "percentage": {
+          "pos": "n.",
+          "meaning": "百分比",
+          "ipa": "pərˈsentɪdʒ"
+        },
+        "statistics": {
+          "pos": "n.",
+          "meaning": "统计数据",
+          "ipa": "stəˈtɪstɪks"
+        },
+        "death": {
+          "pos": "n.",
+          "meaning": "死亡",
+          "ipa": "deθ"
+        },
+        "injure": {
+          "pos": "v.",
+          "meaning": "使受伤",
+          "ipa": "ˈɪndʒər"
+        },
+        "panic": {
+          "pos": "n./v.",
+          "meaning": "恐慌",
+          "ipa": "ˈpænɪk"
+        },
+        "cyclist": {
+          "pos": "n.",
+          "meaning": "骑自行车的人",
+          "ipa": "ˈsaɪklɪst"
+        },
+        "calm": {
+          "pos": "adj.",
+          "meaning": "冷静的",
+          "ipa": "kɑːm"
+        },
+        "first aid": {
+          "pos": "n.",
+          "meaning": "急救",
+          "ipa": "fɜːrst eɪd"
+        }
+      },
+      "Unit5": {
+        "official": {
+          "pos": "adj.",
+          "meaning": "官方的",
+          "ipa": "əˈfɪʃl"
+        },
+        "dialect": {
+          "pos": "n.",
+          "meaning": "方言",
+          "ipa": "ˈdaɪəlekt"
+        },
+        "identity": {
+          "pos": "n.",
+          "meaning": "身份",
+          "ipa": "aɪˈdentəti"
+        },
+        "expression": {
+          "pos": "n.",
+          "meaning": "表达",
+          "ipa": "ɪkˈspreʃn"
+        },
+        "alphabet": {
+          "pos": "n.",
+          "meaning": "字母表",
+          "ipa": "ˈælfəbet"
+        },
+        "character": {
+          "pos": "n.",
+          "meaning": "汉字；角色",
+          "ipa": "ˈkærəktər"
+        },
+        "translation": {
+          "pos": "n.",
+          "meaning": "翻译",
+          "ipa": "trænsˈleɪʃn"
+        },
+        "multilingual": {
+          "pos": "adj.",
+          "meaning": "多语言的",
+          "ipa": "ˌmʌltiˈlɪŋɡwəl"
+        },
+        "extinct": {
+          "pos": "adj.",
+          "meaning": "灭绝的",
+          "ipa": "ɪkˈstɪŋkt"
+        },
+        "endangered": {
+          "pos": "adj.",
+          "meaning": "濒危的",
+          "ipa": "ɪnˈdeɪndʒərd"
+        },
+        "revive": {
+          "pos": "v.",
+          "meaning": "复兴",
+          "ipa": "rɪˈvaɪv"
+        },
+        "native": {
+          "pos": "adj.",
+          "meaning": "本国的",
+          "ipa": "ˈneɪtɪv"
+        },
+        "speaker": {
+          "pos": "n.",
+          "meaning": "说某种语言的人",
+          "ipa": "ˈspiːkər"
+        },
+        "usage": {
+          "pos": "n.",
+          "meaning": "使用",
+          "ipa": "ˈjuːsɪdʒ"
+        },
+        "fluency": {
+          "pos": "n.",
+          "meaning": "流利",
+          "ipa": "ˈfluːənsi"
+        },
+        "accent": {
+          "pos": "n.",
+          "meaning": "口音",
+          "ipa": "ˈæksənt"
+        },
+        "oral": {
+          "pos": "adj.",
+          "meaning": "口头的",
+          "ipa": "ˈɔːrəl"
+        },
+        "literature": {
+          "pos": "n.",
+          "meaning": "文学",
+          "ipa": "ˈlɪtrətʃər"
+        },
+        "classic": {
+          "pos": "n.",
+          "meaning": "经典作品",
+          "ipa": "ˈklæsɪk"
+        },
+        "poetry": {
+          "pos": "n.",
+          "meaning": "诗歌",
+          "ipa": "ˈpoʊətri"
+        },
+        "poem": {
+          "pos": "n.",
+          "meaning": "诗",
+          "ipa": "ˈpoʊəm"
+        },
+        "quote": {
+          "pos": "v.",
+          "meaning": "引用",
+          "ipa": "kwoʊt"
+        },
+        "contribution": {
+          "pos": "n.",
+          "meaning": "贡献",
+          "ipa": "ˌkɑːntrɪˈbjuːʃn"
+        },
+        "significant": {
+          "pos": "adj.",
+          "meaning": "重要的",
+          "ipa": "sɪɡˈnɪfɪkənt"
+        },
+        "globalization": {
+          "pos": "n.",
+          "meaning": "全球化",
+          "ipa": "ˌɡloʊbələˈzeɪʃn"
+        }
+      }
+    },
+    "必修二": {
+      "Unit1": {
+        "culture": {
+          "pos": "n.",
+          "meaning": "文化",
+          "ipa": "ˈkʌltʃər"
+        },
+        "heritage": {
+          "pos": "n.",
+          "meaning": "遗产",
+          "ipa": "ˈherɪtɪdʒ"
+        },
+        "site": {
+          "pos": "n.",
+          "meaning": "遗址",
+          "ipa": "saɪt"
+        },
+        "ancient": {
+          "pos": "adj.",
+          "meaning": "古代的",
+          "ipa": "ˈeɪnʃənt"
+        },
+        "civilization": {
+          "pos": "n.",
+          "meaning": "文明",
+          "ipa": "ˌsɪvəlaɪˈzeɪʃn"
+        },
+        "temple": {
+          "pos": "n.",
+          "meaning": "寺庙",
+          "ipa": "ˈtempəl"
+        },
+        "palace": {
+          "pos": "n.",
+          "meaning": "宫殿",
+          "ipa": "ˈpæləs"
+        },
+        "statue": {
+          "pos": "n.",
+          "meaning": "雕像",
+          "ipa": "ˈstætʃuː"
+        },
+        "ruin": {
+          "pos": "n.",
+          "meaning": "废墟",
+          "ipa": "ˈruːɪn"
+        },
+        "preserve": {
+          "pos": "v.",
+          "meaning": "保护",
+          "ipa": "prɪˈzɜːrv"
+        },
+        "protect": {
+          "pos": "v.",
+          "meaning": "保护",
+          "ipa": "prəˈtekt"
+        },
+        "restore": {
+          "pos": "v.",
+          "meaning": "修复",
+          "ipa": "rɪˈstɔːr"
+        },
+        "damage": {
+          "pos": "n./v.",
+          "meaning": "损坏",
+          "ipa": "ˈdæmɪdʒ"
+        },
+        "destroy": {
+          "pos": "v.",
+          "meaning": "摧毁",
+          "ipa": "dɪˈstrɔɪ"
+        },
+        "threat": {
+          "pos": "n.",
+          "meaning": "威胁",
+          "ipa": "θret"
+        },
+        "threaten": {
+          "pos": "v.",
+          "meaning": "威胁",
+          "ipa": "ˈθretən"
+        },
+        "surroundings": {
+          "pos": "n.",
+          "meaning": "环境",
+          "ipa": "səˈraʊndɪŋz"
+        },
+        "balance": {
+          "pos": "n.",
+          "meaning": "平衡",
+          "ipa": "ˈbæləns"
+        },
+        "ecosystem": {
+          "pos": "n.",
+          "meaning": "生态系统",
+          "ipa": "ˈiːkoʊˌsɪstəm"
+        },
+        "endangered": {
+          "pos": "adj.",
+          "meaning": "濒危的",
+          "ipa": "ɪnˈdeɪndʒərd"
+        },
+        "species": {
+          "pos": "n.",
+          "meaning": "物种",
+          "ipa": "ˈspiːʃiːz"
+        },
+        "extinct": {
+          "pos": "adj.",
+          "meaning": "灭绝的",
+          "ipa": "ɪkˈstɪŋkt"
+        },
+        "conservation": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "ˌkɑːnsərˈveɪʃn"
+        },
+        "volunteer": {
+          "pos": "n./v.",
+          "meaning": "志愿者；志愿",
+          "ipa": "ˌvɑːlənˈtɪr"
+        },
+        "donate": {
+          "pos": "v.",
+          "meaning": "捐赠",
+          "ipa": "doʊˈneɪt"
+        }
+      },
+      "Unit2": {
+        "wildlife": {
+          "pos": "n.",
+          "meaning": "野生动物",
+          "ipa": "ˈwaɪldlaɪf"
+        },
+        "protection": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "prəˈtekʃn"
+        },
+        "habitat": {
+          "pos": "n.",
+          "meaning": "栖息地",
+          "ipa": "ˈhæbɪtæt"
+        },
+        "forest": {
+          "pos": "n.",
+          "meaning": "森林",
+          "ipa": "ˈfɔːrɪst"
+        },
+        "jungle": {
+          "pos": "n.",
+          "meaning": "丛林",
+          "ipa": "ˈdʒʌŋɡl"
+        },
+        "desert": {
+          "pos": "n.",
+          "meaning": "沙漠",
+          "ipa": "ˈdezərt"
+        },
+        "wetland": {
+          "pos": "n.",
+          "meaning": "湿地",
+          "ipa": "ˈwetlænd"
+        },
+        "ocean": {
+          "pos": "n.",
+          "meaning": "海洋",
+          "ipa": "ˈoʊʃn"
+        },
+        "species": {
+          "pos": "n.",
+          "meaning": "物种",
+          "ipa": "ˈspiːʃiːz"
+        },
+        "mammal": {
+          "pos": "n.",
+          "meaning": "哺乳动物",
+          "ipa": "ˈmæməl"
+        },
+        "reptile": {
+          "pos": "n.",
+          "meaning": "爬行动物",
+          "ipa": "ˈrep.taɪl"
+        },
+        "amphibian": {
+          "pos": "n.",
+          "meaning": "两栖动物",
+          "ipa": "æmˈfɪbiən"
+        },
+        "endangered": {
+          "pos": "adj.",
+          "meaning": "濒危的",
+          "ipa": "ɪnˈdeɪndʒərd"
+        },
+        "extinct": {
+          "pos": "adj.",
+          "meaning": "灭绝的",
+          "ipa": "ɪkˈstɪŋkt"
+        },
+        "threat": {
+          "pos": "n.",
+          "meaning": "威胁",
+          "ipa": "θret"
+        },
+        "poaching": {
+          "pos": "n.",
+          "meaning": "偷猎",
+          "ipa": "ˈpoʊtʃɪŋ"
+        },
+        "illegal": {
+          "pos": "adj.",
+          "meaning": "非法的",
+          "ipa": "ɪˈliːɡəl"
+        },
+        "hunt": {
+          "pos": "v.",
+          "meaning": "猎杀",
+          "ipa": "hʌnt"
+        },
+        "fur": {
+          "pos": "n.",
+          "meaning": "毛皮",
+          "ipa": "fɜːr"
+        },
+        "ivory": {
+          "pos": "n.",
+          "meaning": "象牙",
+          "ipa": "ˈaɪvəri"
+        },
+        "conservation": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "ˌkɑːnsərˈveɪʃn"
+        },
+        "reserve": {
+          "pos": "n.",
+          "meaning": "保护区",
+          "ipa": "rɪˈzɜːrv"
+        },
+        "project": {
+          "pos": "n.",
+          "meaning": "项目",
+          "ipa": "ˈprɑːdʒekt"
+        },
+        "awareness": {
+          "pos": "n.",
+          "meaning": "意识",
+          "ipa": "əˈwerəs"
+        },
+        "campaign": {
+          "pos": "n.",
+          "meaning": "运动",
+          "ipa": "kæmˈpeɪn"
+        }
+      },
+      "Unit3": {
+        "internet": {
+          "pos": "n.",
+          "meaning": "互联网",
+          "ipa": "ˈɪntərnet"
+        },
+        "network": {
+          "pos": "n.",
+          "meaning": "网络",
+          "ipa": "ˈnetwɜːrk"
+        },
+        "online": {
+          "pos": "adv.",
+          "meaning": "在线",
+          "ipa": "ˌɑːnˈlaɪn"
+        },
+        "digital": {
+          "pos": "adj.",
+          "meaning": "数字的",
+          "ipa": "ˈdɪdʒɪtl"
+        },
+        "technology": {
+          "pos": "n.",
+          "meaning": "技术",
+          "ipa": "tekˈnɑːlədʒi"
+        },
+        "app": {
+          "pos": "n.",
+          "meaning": "应用程序",
+          "ipa": "æp"
+        },
+        "upload": {
+          "pos": "v.",
+          "meaning": "上传",
+          "ipa": "ˌʌpˈloʊd"
+        },
+        "download": {
+          "pos": "v.",
+          "meaning": "下载",
+          "ipa": "ˌdaʊnˈloʊd"
+        },
+        "share": {
+          "pos": "v.",
+          "meaning": "分享",
+          "ipa": "ʃer"
+        },
+        "social media": {
+          "pos": "n.",
+          "meaning": "社交媒体",
+          "ipa": "ˈsoʊʃəl ˈmiːdiə"
+        },
+        "blog": {
+          "pos": "n.",
+          "meaning": "博客",
+          "ipa": "blɑːɡ"
+        },
+        "post": {
+          "pos": "v.",
+          "meaning": "发布",
+          "ipa": "poʊst"
+        },
+        "comment": {
+          "pos": "n.",
+          "meaning": "评论",
+          "ipa": "ˈkɑːment"
+        },
+        "like": {
+          "pos": "v.",
+          "meaning": "点赞",
+          "ipa": "laɪk"
+        },
+        "follower": {
+          "pos": "n.",
+          "meaning": "关注者",
+          "ipa": "ˈfɑːloʊər"
+        },
+        "cyberbullying": {
+          "pos": "n.",
+          "meaning": "网络欺凌",
+          "ipa": "ˈsaɪbərˌbʊliːɪŋ"
+        },
+        "privacy": {
+          "pos": "n.",
+          "meaning": "隐私",
+          "ipa": "ˈpraɪvəsi"
+        },
+        "secure": {
+          "pos": "adj.",
+          "meaning": "安全的",
+          "ipa": "sɪˈkjʊr"
+        },
+        "password": {
+          "pos": "n.",
+          "meaning": "密码",
+          "ipa": "ˈpæswɜːrd"
+        },
+        "addicted": {
+          "pos": "adj.",
+          "meaning": "上瘾的",
+          "ipa": "əˈdɪktɪd"
+        },
+        "addiction": {
+          "pos": "n.",
+          "meaning": "上瘾",
+          "ipa": "əˈdɪkʃn"
+        },
+        "balance": {
+          "pos": "n.",
+          "meaning": "平衡",
+          "ipa": "ˈbæləns"
+        },
+        "screen time": {
+          "pos": "n.",
+          "meaning": "屏幕使用时间",
+          "ipa": "skriːn taɪm"
+        },
+        "distraction": {
+          "pos": "n.",
+          "meaning": "分心",
+          "ipa": "dɪˈstrækʃn"
+        },
+        "focus": {
+          "pos": "v.",
+          "meaning": "集中注意力",
+          "ipa": "ˈfoʊkəs"
+        }
+      },
+      "Unit4": {
+        "music": {
+          "pos": "n.",
+          "meaning": "音乐",
+          "ipa": "ˈmjuːzɪk"
+        },
+        "genre": {
+          "pos": "n.",
+          "meaning": "类型",
+          "ipa": "ˈdʒɑːnrə"
+        },
+        "pop": {
+          "pos": "n.",
+          "meaning": "流行音乐",
+          "ipa": "pɑːp"
+        },
+        "rock": {
+          "pos": "n.",
+          "meaning": "摇滚乐",
+          "ipa": "rɑːk"
+        },
+        "jazz": {
+          "pos": "n.",
+          "meaning": "爵士乐",
+          "ipa": "dʒæz"
+        },
+        "classical": {
+          "pos": "adj.",
+          "meaning": "古典的",
+          "ipa": "ˈklæsɪkl"
+        },
+        "folk": {
+          "pos": "adj.",
+          "meaning": "民间的",
+          "ipa": "foʊk"
+        },
+        "instrument": {
+          "pos": "n.",
+          "meaning": "乐器",
+          "ipa": "ˈɪnstrəmənt"
+        },
+        "guitar": {
+          "pos": "n.",
+          "meaning": "吉他",
+          "ipa": "ɡɪˈtɑːr"
+        },
+        "piano": {
+          "pos": "n.",
+          "meaning": "钢琴",
+          "ipa": "piˈænoʊ"
+        },
+        "drum": {
+          "pos": "n.",
+          "meaning": "鼓",
+          "ipa": "drʌm"
+        },
+        "violin": {
+          "pos": "n.",
+          "meaning": "小提琴",
+          "ipa": "ˌvaɪəˈlɪn"
+        },
+        "band": {
+          "pos": "n.",
+          "meaning": "乐队",
+          "ipa": "bænd"
+        },
+        "perform": {
+          "pos": "v.",
+          "meaning": "表演",
+          "ipa": "pərˈfɔːrm"
+        },
+        "performance": {
+          "pos": "n.",
+          "meaning": "演出",
+          "ipa": "pərˈfɔːrməns"
+        },
+        "audience": {
+          "pos": "n.",
+          "meaning": "观众",
+          "ipa": "ˈɔːdiəns"
+        },
+        "concert": {
+          "pos": "n.",
+          "meaning": "音乐会",
+          "ipa": "ˈkɑːnsərt"
+        },
+        "tour": {
+          "pos": "n.",
+          "meaning": "巡演",
+          "ipa": "tʊr"
+        },
+        "hit": {
+          "pos": "n.",
+          "meaning": "热门歌曲",
+          "ipa": "hɪt"
+        },
+        "album": {
+          "pos": "n.",
+          "meaning": "专辑",
+          "ipa": "ˈælbəm"
+        },
+        "lyrics": {
+          "pos": "n.",
+          "meaning": "歌词",
+          "ipa": "ˈlɪrɪks"
+        },
+        "melody": {
+          "pos": "n.",
+          "meaning": "旋律",
+          "ipa": "ˈmelədi"
+        },
+        "rhythm": {
+          "pos": "n.",
+          "meaning": "节奏",
+          "ipa": "ˈrɪðəm"
+        },
+        "compose": {
+          "pos": "v.",
+          "meaning": "作曲",
+          "ipa": "kəmˈpoʊz"
+        },
+        "composer": {
+          "pos": "n.",
+          "meaning": "作曲家",
+          "ipa": "kəmˈpoʊzər"
+        },
+        "influence": {
+          "pos": "n./v.",
+          "meaning": "影响",
+          "ipa": "ˈɪnfluəns"
+        }
+      },
+      "Unit5": {
+        "food": {
+          "pos": "n.",
+          "meaning": "食物",
+          "ipa": "fuːd"
+        },
+        "cuisine": {
+          "pos": "n.",
+          "meaning": "菜肴",
+          "ipa": "kwɪˈziːn"
+        },
+        "traditional": {
+          "pos": "adj.",
+          "meaning": "传统的",
+          "ipa": "trəˈdɪʃənl"
+        },
+        "ingredient": {
+          "pos": "n.",
+          "meaning": "成分",
+          "ipa": "ɪnˈɡriːdiənt"
+        },
+        "spice": {
+          "pos": "n.",
+          "meaning": "香料",
+          "ipa": "spaɪs"
+        },
+        "flavor": {
+          "pos": "n.",
+          "meaning": "味道",
+          "ipa": "ˈfleɪvər"
+        },
+        "sweet": {
+          "pos": "adj.",
+          "meaning": "甜的",
+          "ipa": "swiːt"
+        },
+        "sour": {
+          "pos": "adj.",
+          "meaning": "酸的",
+          "ipa": "ˈsaʊər"
+        },
+        "salty": {
+          "pos": "adj.",
+          "meaning": "咸的",
+          "ipa": "ˈsɔːlti"
+        },
+        "bitter": {
+          "pos": "adj.",
+          "meaning": "苦的",
+          "ipa": "ˈbɪtər"
+        },
+        "spicy": {
+          "pos": "adj.",
+          "meaning": "辣的",
+          "ipa": "ˈspaɪsi"
+        },
+        "taste": {
+          "pos": "n.",
+          "meaning": "味道",
+          "ipa": "teɪst"
+        },
+        "delicious": {
+          "pos": "adj.",
+          "meaning": "美味的",
+          "ipa": "dɪˈlɪʃəs"
+        },
+        "nutritious": {
+          "pos": "adj.",
+          "meaning": "有营养的",
+          "ipa": "nuːˈtrɪʃəs"
+        },
+        "diet": {
+          "pos": "n.",
+          "meaning": "饮食",
+          "ipa": "ˈdaɪət"
+        },
+        "balanced": {
+          "pos": "adj.",
+          "meaning": "均衡的",
+          "ipa": "ˈbælənst"
+        },
+        "vegetarian": {
+          "pos": "n.",
+          "meaning": "素食者",
+          "ipa": "ˌvedʒəˈteriən"
+        },
+        "vegan": {
+          "pos": "n.",
+          "meaning": "严格素食者",
+          "ipa": "ˈviːɡən"
+        },
+        "meat": {
+          "pos": "n.",
+          "meaning": "肉类",
+          "ipa": "miːt"
+        },
+        "seafood": {
+          "pos": "n.",
+          "meaning": "海鲜",
+          "ipa": "ˈsiːfuːd"
+        },
+        "rice": {
+          "pos": "n.",
+          "meaning": "米饭",
+          "ipa": "raɪs"
+        },
+        "noodle": {
+          "pos": "n.",
+          "meaning": "面条",
+          "ipa": "ˈnuːdl"
+        },
+        "cook": {
+          "pos": "v.",
+          "meaning": "烹饪",
+          "ipa": "kʊk"
+        },
+        "recipe": {
+          "pos": "n.",
+          "meaning": "食谱",
+          "ipa": "ˈresəpi"
+        },
+        "chef": {
+          "pos": "n.",
+          "meaning": "厨师",
+          "ipa": "ʃef"
+        }
+      }
+    },
+    "必修三": {
+      "Unit1": {
+        "festival": {
+          "pos": "n.",
+          "meaning": "节日",
+          "ipa": "ˈfɛstɪvl"
+        },
+        "celebration": {
+          "pos": "n.",
+          "meaning": "庆祝",
+          "ipa": "ˌsɛlɪˈbreɪʃn"
+        },
+        "occasion": {
+          "pos": "n.",
+          "meaning": "场合",
+          "ipa": "əˈkeɪʒn"
+        },
+        "custom": {
+          "pos": "n.",
+          "meaning": "风俗",
+          "ipa": "ˈkʌstəm"
+        },
+        "tradition": {
+          "pos": "n.",
+          "meaning": "传统",
+          "ipa": "trəˈdɪʃn"
+        },
+        "ancestor": {
+          "pos": "n.",
+          "meaning": "祖先",
+          "ipa": "ˈænsestər"
+        },
+        "origin": {
+          "pos": "n.",
+          "meaning": "起源",
+          "ipa": "ˈɔrɪdʒɪn"
+        },
+        "religious": {
+          "pos": "adj.",
+          "meaning": "宗教的",
+          "ipa": "rɪˈlidʒəs"
+        },
+        "belief": {
+          "pos": "n.",
+          "meaning": "信仰",
+          "ipa": "bɪˈliːf"
+        },
+        "ritual": {
+          "pos": "n.",
+          "meaning": "仪式",
+          "ipa": "ˈrɪtʃuəl"
+        },
+        "ceremony": {
+          "pos": "n.",
+          "meaning": "典礼",
+          "ipa": "ˈserəmoʊni"
+        },
+        "decorate": {
+          "pos": "v.",
+          "meaning": "装饰",
+          "ipa": "ˈdɛkəreɪt"
+        },
+        "decoration": {
+          "pos": "n.",
+          "meaning": "装饰品",
+          "ipa": "ˌdɛkəˈreɪʃn"
+        },
+        "costume": {
+          "pos": "n.",
+          "meaning": "服装",
+          "ipa": "ˈkɑːstuːm"
+        },
+        "mask": {
+          "pos": "n.",
+          "meaning": "面具",
+          "ipa": "mæsk"
+        },
+        "parade": {
+          "pos": "n.",
+          "meaning": "游行",
+          "ipa": "pəˈreɪd"
+        },
+        "fireworks": {
+          "pos": "n.",
+          "meaning": "烟花",
+          "ipa": "ˈfaɪərwɜːrks"
+        },
+        "lantern": {
+          "pos": "n.",
+          "meaning": "灯笼",
+          "ipa": "ˈlæntərn"
+        },
+        "harvest": {
+          "pos": "n.",
+          "meaning": "收获",
+          "ipa": "ˈhɑːrvɪst"
+        },
+        "grateful": {
+          "pos": "adj.",
+          "meaning": "感激的",
+          "ipa": "ˈɡreɪtfl"
+        },
+        "thanksgiving": {
+          "pos": "n.",
+          "meaning": "感恩节",
+          "ipa": "ˌθæŋksˈɡɪvɪŋ"
+        },
+        "ancestor": {
+          "pos": "n.",
+          "meaning": "祖先",
+          "ipa": "ˈænsestər"
+        },
+        "memorial": {
+          "pos": "n.",
+          "meaning": "纪念",
+          "ipa": "məˈmɔːriəl"
+        },
+        "commemorate": {
+          "pos": "v.",
+          "meaning": "纪念",
+          "ipa": "kəˈmeməreɪt"
+        }
+      },
+      "Unit2": {
+        "health": {
+          "pos": "n.",
+          "meaning": "健康",
+          "ipa": "hɛlθ"
+        },
+        "fitness": {
+          "pos": "n.",
+          "meaning": "健康状况",
+          "ipa": "ˈfɪtnəs"
+        },
+        "well-being": {
+          "pos": "n.",
+          "meaning": "幸福",
+          "ipa": "ˌwɛlˈbiːɪŋ"
+        },
+        "lifestyle": {
+          "pos": "n.",
+          "meaning": "生活方式",
+          "ipa": "ˈlaɪfstaɪl"
+        },
+        "diet": {
+          "pos": "n.",
+          "meaning": "饮食",
+          "ipa": "ˈdaɪət"
+        },
+        "nutrition": {
+          "pos": "n.",
+          "meaning": "营养",
+          "ipa": "nuˈtrɪʃn"
+        },
+        "balanced": {
+          "pos": "adj.",
+          "meaning": "均衡的",
+          "ipa": "ˈbælənst"
+        },
+        "calorie": {
+          "pos": "n.",
+          "meaning": "卡路里",
+          "ipa": "ˈkæləri"
+        },
+        "protein": {
+          "pos": "n.",
+          "meaning": "蛋白质",
+          "ipa": "ˈproʊtiːn"
+        },
+        "carbohydrate": {
+          "pos": "n.",
+          "meaning": "碳水化合物",
+          "ipa": "ˌkɑːrboʊˈhaɪdreɪt"
+        },
+        "fat": {
+          "pos": "n.",
+          "meaning": "脂肪",
+          "ipa": "fæt"
+        },
+        "vitamin": {
+          "pos": "n.",
+          "meaning": "维生素",
+          "ipa": "ˈvaɪtəmɪn"
+        },
+        "mineral": {
+          "pos": "n.",
+          "meaning": "矿物质",
+          "ipa": "ˈmɪnərəl"
+        },
+        "exercise": {
+          "pos": "n./v.",
+          "meaning": "锻炼",
+          "ipa": "ˈɛksərsaɪz"
+        },
+        "workout": {
+          "pos": "n.",
+          "meaning": "锻炼",
+          "ipa": "ˈwɜːrkaʊt"
+        },
+        "cardio": {
+          "pos": "n.",
+          "meaning": "有氧运动",
+          "ipa": "ˈkɑːrdioʊ"
+        },
+        "strength": {
+          "pos": "n.",
+          "meaning": "力量",
+          "ipa": "streŋθ"
+        },
+        "flexibility": {
+          "pos": "n.",
+          "meaning": "柔韧性",
+          "ipa": "ˌfleksəˈbɪləti"
+        },
+        "mental": {
+          "pos": "adj.",
+          "meaning": "心理的",
+          "ipa": "ˈmentl"
+        },
+        "stress": {
+          "pos": "n.",
+          "meaning": "压力",
+          "ipa": "strɛs"
+        },
+        "relax": {
+          "pos": "v.",
+          "meaning": "放松",
+          "ipa": "rɪˈlæks"
+        },
+        "meditation": {
+          "pos": "n.",
+          "meaning": "冥想",
+          "ipa": "ˌmɛdɪˈteɪʃn"
+        },
+        "sleep": {
+          "pos": "n.",
+          "meaning": "睡眠",
+          "ipa": "sliːp"
+        },
+        "routine": {
+          "pos": "n.",
+          "meaning": "日常",
+          "ipa": "ruːˈtiːn"
+        }
+      },
+      "Unit3": {
+        "discovery": {
+          "pos": "n.",
+          "meaning": "发现",
+          "ipa": "dɪˈskʌvəri"
+        },
+        "exploration": {
+          "pos": "n.",
+          "meaning": "探索",
+          "ipa": "ˌɛkspləˈreɪʃn"
+        },
+        "explorer": {
+          "pos": "n.",
+          "meaning": "探险家",
+          "ipa": "ɪkˈsplɔːrər"
+        },
+        "voyage": {
+          "pos": "n.",
+          "meaning": "航行",
+          "ipa": "ˈvɔɪədʒ"
+        },
+        "journey": {
+          "pos": "n.",
+          "meaning": "旅程",
+          "ipa": "ˈdʒɜːrni"
+        },
+        "expedition": {
+          "pos": "n.",
+          "meaning": "远征",
+          "ipa": "ˌɛkspəˈdɪʃn"
+        },
+        "survive": {
+          "pos": "v.",
+          "meaning": "生存",
+          "ipa": "sərˈvaɪv"
+        },
+        "survival": {
+          "pos": "n.",
+          "meaning": "生存",
+          "ipa": "sərˈvaɪvl"
+        },
+        "extreme": {
+          "pos": "adj.",
+          "meaning": "极端的",
+          "ipa": "ɪkˈstriːm"
+        },
+        "climate": {
+          "pos": "n.",
+          "meaning": "气候",
+          "ipa": "ˈklaɪmət"
+        },
+        "temperature": {
+          "pos": "n.",
+          "meaning": "温度",
+          "ipa": "ˈtɛmpərətʃər"
+        },
+        "freezing": {
+          "pos": "adj.",
+          "meaning": "极冷的",
+          "ipa": "ˈfriːzɪŋ"
+        },
+        "blizzard": {
+          "pos": "n.",
+          "meaning": "暴风雪",
+          "ipa": "ˈblɪzərd"
+        },
+        "desert": {
+          "pos": "n.",
+          "meaning": "沙漠",
+          "ipa": "ˈdɛzərt"
+        },
+        "oasis": {
+          "pos": "n.",
+          "meaning": "绿洲",
+          "ipa": "oʊˈeɪsɪs"
+        },
+        "jungle": {
+          "pos": "n.",
+          "meaning": "丛林",
+          "ipa": "ˈdʒʌŋɡl"
+        },
+        "wilderness": {
+          "pos": "n.",
+          "meaning": "荒野",
+          "ipa": "ˈwɪldərnəs"
+        },
+        "equipment": {
+          "pos": "n.",
+          "meaning": "装备",
+          "ipa": "ɪˈkwɪpmənt"
+        },
+        "survival kit": {
+          "pos": "n.",
+          "meaning": "生存包",
+          "ipa": "sərˈvaɪvl kɪt"
+        },
+        "navigate": {
+          "pos": "v.",
+          "meaning": "导航",
+          "ipa": "ˈnævɪɡeɪt"
+        },
+        "compass": {
+          "pos": "n.",
+          "meaning": "指南针",
+          "ipa": "ˈkʌmpəs"
+        },
+        "map": {
+          "pos": "n.",
+          "meaning": "地图",
+          "ipa": "mæp"
+        },
+        "endure": {
+          "pos": "v.",
+          "meaning": "忍受",
+          "ipa": "ɪnˈdʊr"
+        },
+        "courage": {
+          "pos": "n.",
+          "meaning": "勇气",
+          "ipa": "ˈkɜːrɪdʒ"
+        },
+        "determination": {
+          "pos": "n.",
+          "meaning": "决心",
+          "ipa": "dɪˌtɜːrmɪˈneɪʃn"
+        }
+      },
+      "Unit4": {
+        "space": {
+          "pos": "n.",
+          "meaning": "太空",
+          "ipa": "speɪs"
+        },
+        "universe": {
+          "pos": "n.",
+          "meaning": "宇宙",
+          "ipa": "ˈjuːnɪvɜːrs"
+        },
+        "galaxy": {
+          "pos": "n.",
+          "meaning": "星系",
+          "ipa": "ˈɡæləksi"
+        },
+        "planet": {
+          "pos": "n.",
+          "meaning": "行星",
+          "ipa": "ˈplænɪt"
+        },
+        "earth": {
+          "pos": "n.",
+          "meaning": "地球",
+          "ipa": "ɜːrθ"
+        },
+        "moon": {
+          "pos": "n.",
+          "meaning": "月亮",
+          "ipa": "muːn"
+        },
+        "sun": {
+          "pos": "n.",
+          "meaning": "太阳",
+          "ipa": "sʌn"
+        },
+        "star": {
+          "pos": "n.",
+          "meaning": "恒星",
+          "ipa": "stɑːr"
+        },
+        "astronaut": {
+          "pos": "n.",
+          "meaning": "宇航员",
+          "ipa": "ˈæstrənɔːt"
+        },
+        "cosmonaut": {
+          "pos": "n.",
+          "meaning": "航天员（俄）",
+          "ipa": "ˈkɑːzmənoʊt"
+        },
+        "rocket": {
+          "pos": "n.",
+          "meaning": "火箭",
+          "ipa": "ˈrɑːkɪt"
+        },
+        "spaceship": {
+          "pos": "n.",
+          "meaning": "宇宙飞船",
+          "ipa": "ˈspeɪsʃɪp"
+        },
+        "satellite": {
+          "pos": "n.",
+          "meaning": "卫星",
+          "ipa": "ˈsætəlaɪt"
+        },
+        "orbit": {
+          "pos": "n.",
+          "meaning": "轨道",
+          "ipa": "ˈɔːrbɪt"
+        },
+        "gravity": {
+          "pos": "n.",
+          "meaning": "引力",
+          "ipa": "ˈɡrævəti"
+        },
+        "weightless": {
+          "pos": "adj.",
+          "meaning": "失重的",
+          "ipa": "ˈweɪtləs"
+        },
+        "mission": {
+          "pos": "n.",
+          "meaning": "任务",
+          "ipa": "ˈmɪʃn"
+        },
+        "launch": {
+          "pos": "v.",
+          "meaning": "发射",
+          "ipa": "lɔːntʃ"
+        },
+        "land": {
+          "pos": "v.",
+          "meaning": "着陆",
+          "ipa": "lænd"
+        },
+        "explore": {
+          "pos": "v.",
+          "meaning": "探索",
+          "ipa": "ɪkˈsplɔːr"
+        },
+        "discovery": {
+          "pos": "n.",
+          "meaning": "发现",
+          "ipa": "dɪˈskʌvəri"
+        },
+        "telescope": {
+          "pos": "n.",
+          "meaning": "望远镜",
+          "ipa": "ˈtelɪskoʊp"
+        },
+        "observatory": {
+          "pos": "n.",
+          "meaning": "天文台",
+          "ipa": "əˈbɑːrvətɔːri"
+        },
+        "alien": {
+          "pos": "n.",
+          "meaning": "外星人",
+          "ipa": "ˈeɪliən"
+        },
+        "atmosphere": {
+          "pos": "n.",
+          "meaning": "大气层",
+          "ipa": "ˈætməsfɪr"
+        }
+      },
+      "Unit5": {
+        "relationship": {
+          "pos": "n.",
+          "meaning": "关系",
+          "ipa": "rɪˈleɪʃnʃɪp"
+        },
+        "friendship": {
+          "pos": "n.",
+          "meaning": "友谊",
+          "ipa": "ˈfrendʃɪp"
+        },
+        "bond": {
+          "pos": "n.",
+          "meaning": "纽带",
+          "ipa": "bɑːnd"
+        },
+        "trust": {
+          "pos": "n./v.",
+          "meaning": "信任",
+          "ipa": "trʌst"
+        },
+        "loyal": {
+          "pos": "adj.",
+          "meaning": "忠诚的",
+          "ipa": "ˈlɔɪəl"
+        },
+        "support": {
+          "pos": "n./v.",
+          "meaning": "支持",
+          "ipa": "səˈpɔːrt"
+        },
+        "conflict": {
+          "pos": "n.",
+          "meaning": "冲突",
+          "ipa": "ˈkɑːnflɪkt"
+        },
+        "resolve": {
+          "pos": "v.",
+          "meaning": "解决",
+          "ipa": "rɪˈzɑːlv"
+        },
+        "compromise": {
+          "pos": "n./v.",
+          "meaning": "妥协",
+          "ipa": "ˈkɑːmprəmaɪz"
+        },
+        "forgive": {
+          "pos": "v.",
+          "meaning": "原谅",
+          "ipa": "fərˈɡɪv"
+        },
+        "apologize": {
+          "pos": "v.",
+          "meaning": "道歉",
+          "ipa": "əˈpɑːlədʒaɪz"
+        },
+        "misunderstand": {
+          "pos": "v.",
+          "meaning": "误解",
+          "ipa": "ˌmɪsʌndərˈstænd"
+        },
+        "communication": {
+          "pos": "n.",
+          "meaning": "沟通",
+          "ipa": "kəˌmjuːnɪˈkeɪʃn"
+        },
+        "effective": {
+          "pos": "adj.",
+          "meaning": "有效的",
+          "ipa": "ɪˈfektɪv"
+        },
+        "emotion": {
+          "pos": "n.",
+          "meaning": "情绪",
+          "ipa": "ɪˈmoʊʃn"
+        },
+        "express": {
+          "pos": "v.",
+          "meaning": "表达",
+          "ipa": "ɪkˈsprɛs"
+        },
+        "empathy": {
+          "pos": "n.",
+          "meaning": "同理心",
+          "ipa": "ˈɛmpəθi"
+        },
+        "respect": {
+          "pos": "n./v.",
+          "meaning": "尊重",
+          "ipa": "rɪˈspɛkt"
+        },
+        "value": {
+          "pos": "n.",
+          "meaning": "价值观",
+          "ipa": "ˈvæljuː"
+        },
+        "generation": {
+          "pos": "n.",
+          "meaning": "一代人",
+          "ipa": "ˌdʒɛnəˈreɪʃn"
+        },
+        "gap": {
+          "pos": "n.",
+          "meaning": "代沟",
+          "ipa": "ɡæp"
+        },
+        "generation gap": {
+          "pos": "n.",
+          "meaning": "代沟",
+          "ipa": "ˌdʒɛnəˈreɪʃn ɡæp"
+        },
+        "peer": {
+          "pos": "n.",
+          "meaning": "同龄人",
+          "ipa": "pɪr"
+        },
+        "pressure": {
+          "pos": "n.",
+          "meaning": "压力",
+          "ipa": "ˈpreʃər"
+        }
+      }
+    }
+  },
+  "高二": {
+    "选修一": {
+      "Unit1": {
+        "heritage": {
+          "pos": "n.",
+          "meaning": "遗产",
+          "ipa": "ˈhɛrɪtɪdʒ"
+        },
+        "cultural heritage": {
+          "pos": "n.",
+          "meaning": "文化遗产",
+          "ipa": "ˈkʌltʃərəl ˈhɛrɪtɪdʒ"
+        },
+        "natural heritage": {
+          "pos": "n.",
+          "meaning": "自然遗产",
+          "ipa": "ˈnætʃərəl ˈhɛrɪtɪdʒ"
+        },
+        "preservation": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "ˌprɛzərˈveɪʃn"
+        },
+        "conservation": {
+          "pos": "n.",
+          "meaning": "保存",
+          "ipa": "ˌkɑːnsərˈveɪʃn"
+        },
+        "restore": {
+          "pos": "v.",
+          "meaning": "修复",
+          "ipa": "rɪˈstɔːr"
+        },
+        "reconstruction": {
+          "pos": "n.",
+          "meaning": "重建",
+          "ipa": "ˌriːkənˈstrʌkʃn"
+        },
+        "site": {
+          "pos": "n.",
+          "meaning": "遗址",
+          "ipa": "saɪt"
+        },
+        "ruin": {
+          "pos": "n.",
+          "meaning": "废墟",
+          "ipa": "ˈruːɪn"
+        },
+        "ancient": {
+          "pos": "adj.",
+          "meaning": "古代的",
+          "ipa": "ˈeɪnʃənt"
+        },
+        "historical": {
+          "pos": "adj.",
+          "meaning": "历史的",
+          "ipa": "hɪˈstɔːrɪkəl"
+        },
+        "archaeology": {
+          "pos": "n.",
+          "meaning": "考古学",
+          "ipa": "ˌɑːrkiˈɑːlədʒi"
+        },
+        "archaeologist": {
+          "pos": "n.",
+          "meaning": "考古学家",
+          "ipa": "ˌɑːrkiəˈlɑːdʒɪst"
+        },
+        "artifact": {
+          "pos": "n.",
+          "meaning": "文物",
+          "ipa": "ˈɑːrtɪfækt"
+        },
+        "exhibit": {
+          "pos": "n./v.",
+          "meaning": "展览",
+          "ipa": "ɪɡˈzɪbɪt"
+        },
+        "museum": {
+          "pos": "n.",
+          "meaning": "博物馆",
+          "ipa": "mjuːˈziːəm"
+        },
+        "display": {
+          "pos": "n./v.",
+          "meaning": "陈列",
+          "ipa": "dɪˈspleɪ"
+        },
+        "significance": {
+          "pos": "n.",
+          "meaning": "意义",
+          "ipa": "sɪɡˈnɪfɪkəns"
+        },
+        "symbol": {
+          "pos": "n.",
+          "meaning": "象征",
+          "ipa": "ˈsɪmbəl"
+        },
+        "identity": {
+          "pos": "n.",
+          "meaning": "身份",
+          "ipa": "aɪˈdentəti"
+        },
+        "belongings": {
+          "pos": "n.",
+          "meaning": "所有物",
+          "ipa": "bɪˈlɔːŋɪŋz"
+        },
+        "ownership": {
+          "pos": "n.",
+          "meaning": "所有权",
+          "ipa": "ˈoʊnərʃɪp"
+        },
+        "return": {
+          "pos": "v.",
+          "meaning": "归还",
+          "ipa": "rɪˈtɜːrn"
+        }
+      },
+      "Unit2": {
+        "literature": {
+          "pos": "n.",
+          "meaning": "文学",
+          "ipa": "ˈlɪtrətʃər"
+        },
+        "fiction": {
+          "pos": "n.",
+          "meaning": "小说",
+          "ipa": "ˈfɪkʃn"
+        },
+        "non-fiction": {
+          "pos": "n.",
+          "meaning": "非小说类",
+          "ipa": "ˌnɑːn ˈfɪkʃn"
+        },
+        "poetry": {
+          "pos": "n.",
+          "meaning": "诗歌",
+          "ipa": "ˈpoʊətri"
+        },
+        "drama": {
+          "pos": "n.",
+          "meaning": "戏剧",
+          "ipa": "ˈdrɑːmə"
+        },
+        "author": {
+          "pos": "n.",
+          "meaning": "作者",
+          "ipa": "ˈɔːθər"
+        },
+        "novelist": {
+          "pos": "n.",
+          "meaning": "小说家",
+          "ipa": "ˈnɑːvəlɪst"
+        },
+        "playwright": {
+          "pos": "n.",
+          "meaning": "剧作家",
+          "ipa": "ˈpleɪraɪt"
+        },
+        "genre": {
+          "pos": "n.",
+          "meaning": "体裁",
+          "ipa": "ˈʒɑːnrə"
+        },
+        "theme": {
+          "pos": "n.",
+          "meaning": "主题",
+          "ipa": "θiːm"
+        },
+        "plot": {
+          "pos": "n.",
+          "meaning": "情节",
+          "ipa": "plɑːt"
+        },
+        "character": {
+          "pos": "n.",
+          "meaning": "人物",
+          "ipa": "ˈkærəktər"
+        },
+        "setting": {
+          "pos": "n.",
+          "meaning": "背景",
+          "ipa": "ˈsetɪŋ"
+        },
+        "narrator": {
+          "pos": "n.",
+          "meaning": "叙述者",
+          "ipa": "nəˈreɪtər"
+        },
+        "point of view": {
+          "pos": "n.",
+          "meaning": "视角",
+          "ipa": "pɔɪnt əv vjuː"
+        },
+        "imagery": {
+          "pos": "n.",
+          "meaning": "意象",
+          "ipa": "ˈɪmədʒəri"
+        },
+        "metaphor": {
+          "pos": "n.",
+          "meaning": "隐喻",
+          "ipa": "ˈmetəfɔːr"
+        },
+        "simile": {
+          "pos": "n.",
+          "meaning": "明喻",
+          "ipa": "ˈsɪməli"
+        },
+        "tone": {
+          "pos": "n.",
+          "meaning": "语气",
+          "ipa": "toʊn"
+        },
+        "mood": {
+          "pos": "n.",
+          "meaning": "氛围",
+          "ipa": "muːd"
+        },
+        "critic": {
+          "pos": "n.",
+          "meaning": "评论家",
+          "ipa": "ˈkrɪtɪk"
+        },
+        "review": {
+          "pos": "n.",
+          "meaning": "评论",
+          "ipa": "rɪˈvjuː"
+        },
+        "interpretation": {
+          "pos": "n.",
+          "meaning": "解读",
+          "ipa": "ˌɪntərprɪˈteɪʃn"
+        }
+      },
+      "Unit3": {
+        "ecosystem": {
+          "pos": "n.",
+          "meaning": "生态系统",
+          "ipa": "ˈiːkoʊˌsɪstəm"
+        },
+        "biodiversity": {
+          "pos": "n.",
+          "meaning": "生物多样性",
+          "ipa": "ˌbaɪoʊdaɪˈvɜːrsəti"
+        },
+        "species": {
+          "pos": "n.",
+          "meaning": "物种",
+          "ipa": "ˈspiːʃiːz"
+        },
+        "endangered": {
+          "pos": "adj.",
+          "meaning": "濒危的",
+          "ipa": "ɪnˈdeɪndʒərd"
+        },
+        "extinct": {
+          "pos": "adj.",
+          "meaning": "灭绝的",
+          "ipa": "ɪkˈstɪŋkt"
+        },
+        "habitat": {
+          "pos": "n.",
+          "meaning": "栖息地",
+          "ipa": "ˈhæbɪtæt"
+        },
+        "deforestation": {
+          "pos": "n.",
+          "meaning": "森林砍伐",
+          "ipa": "ˌdiːˌfɔːrɪˈsteɪʃn"
+        },
+        "pollution": {
+          "pos": "n.",
+          "meaning": "污染",
+          "ipa": "pəˈluːʃn"
+        },
+        "carbon emission": {
+          "pos": "n.",
+          "meaning": "碳排放",
+          "ipa": "ˈkɑːrbən ɪˈmɪʃn"
+        },
+        "climate change": {
+          "pos": "n.",
+          "meaning": "气候变化",
+          "ipa": "ˈklaɪmət tʃeɪndʒ"
+        },
+        "global warming": {
+          "pos": "n.",
+          "meaning": "全球变暖",
+          "ipa": "ˈɡloʊbəl ˈwɔːrmɪŋ"
+        },
+        "sustainable": {
+          "pos": "adj.",
+          "meaning": "可持续的",
+          "ipa": "səˈsteɪnəbl"
+        },
+        "sustainability": {
+          "pos": "n.",
+          "meaning": "可持续性",
+          "ipa": "səˌsteɪnəˈbɪləti"
+        },
+        "recycle": {
+          "pos": "v.",
+          "meaning": "回收",
+          "ipa": "ˌriːˈsaɪkl"
+        },
+        "recycling": {
+          "pos": "n.",
+          "meaning": "回收利用",
+          "ipa": "ˌriːˈsaɪklɪŋ"
+        },
+        "renewable": {
+          "pos": "adj.",
+          "meaning": "可再生的",
+          "ipa": "rɪˈnuːəbl"
+        },
+        "energy source": {
+          "pos": "n.",
+          "meaning": "能源",
+          "ipa": "ˈɛnərdʒi sɔːrs"
+        },
+        "solar power": {
+          "pos": "n.",
+          "meaning": "太阳能",
+          "ipa": "ˈsoʊlər ˈpaʊər"
+        },
+        "wind power": {
+          "pos": "n.",
+          "meaning": "风能",
+          "ipa": "wɪnd ˈpaʊər"
+        },
+        "conservationist": {
+          "pos": "n.",
+          "meaning": "环保主义者",
+          "ipa": "kənˌsɜːrˈveɪʃənɪst"
+        },
+        "advocate": {
+          "pos": "v./n.",
+          "meaning": "倡导",
+          "ipa": "ˈædvəkeɪt"
+        },
+        "campaign": {
+          "pos": "n.",
+          "meaning": "运动",
+          "ipa": "kæmˈpeɪn"
+        },
+        "awareness": {
+          "pos": "n.",
+          "meaning": "意识",
+          "ipa": "əˈweərnəs"
+        }
+      },
+      "Unit4": {
+        "body language": {
+          "pos": "n.",
+          "meaning": "肢体语言",
+          "ipa": "ˈbɑːdi ˈlæŋɡwɪdʒ"
+        },
+        "gesture": {
+          "pos": "n.",
+          "meaning": "手势",
+          "ipa": "ˈdʒɛstʃər"
+        },
+        "facial expression": {
+          "pos": "n.",
+          "meaning": "面部表情",
+          "ipa": "ˈfeɪʃl ɪkˈsprɛʃn"
+        },
+        "posture": {
+          "pos": "n.",
+          "meaning": "姿势",
+          "ipa": "ˈpɑːstʃər"
+        },
+        "eye contact": {
+          "pos": "n.",
+          "meaning": "眼神交流",
+          "ipa": "aɪ ˈkɑːntækt"
+        },
+        "nod": {
+          "pos": "v.",
+          "meaning": "点头",
+          "ipa": "nɑːd"
+        },
+        "shake one's head": {
+          "pos": "v.",
+          "meaning": "摇头",
+          "ipa": "ʃeɪk wʌnz hɛd"
+        },
+        "smile": {
+          "pos": "v./n.",
+          "meaning": "微笑",
+          "ipa": "smaɪl"
+        },
+        "frown": {
+          "pos": "v./n.",
+          "meaning": "皱眉",
+          "ipa": "fraʊn"
+        },
+        "cross arms": {
+          "pos": "v.",
+          "meaning": "交叉双臂",
+          "ipa": "krɔːs ɑːrmz"
+        },
+        "personal space": {
+          "pos": "n.",
+          "meaning": "个人空间",
+          "ipa": "ˈpɜːrsənl speɪs"
+        },
+        "proximity": {
+          "pos": "n.",
+          "meaning": "距离",
+          "ipa": "prɑːkˈsɪməti"
+        },
+        "culture": {
+          "pos": "n.",
+          "meaning": "文化",
+          "ipa": "ˈkʌltʃər"
+        },
+        "cultural difference": {
+          "pos": "n.",
+          "meaning": "文化差异",
+          "ipa": "ˈkʌltʃərəl ˈdɪfərəns"
+        },
+        "misinterpret": {
+          "pos": "v.",
+          "meaning": "误解",
+          "ipa": "ˌmɪsɪnˈtɜːrprɪt"
+        },
+        "offend": {
+          "pos": "v.",
+          "meaning": "冒犯",
+          "ipa": "əˈfɛnd"
+        },
+        "polite": {
+          "pos": "adj.",
+          "meaning": "礼貌的",
+          "ipa": "pəˈlaɪt"
+        },
+        "rude": {
+          "pos": "adj.",
+          "meaning": "粗鲁的",
+          "ipa": "ruːd"
+        },
+        "verbal": {
+          "pos": "adj.",
+          "meaning": "口头的",
+          "ipa": "ˈvɜːrbəl"
+        },
+        "non-verbal": {
+          "pos": "adj.",
+          "meaning": "非语言的",
+          "ipa": "ˌnɑːn ˈvɜːrbəl"
+        },
+        "signal": {
+          "pos": "n./v.",
+          "meaning": "信号",
+          "ipa": "ˈsɪɡnəl"
+        },
+        "convey": {
+          "pos": "v.",
+          "meaning": "传达",
+          "ipa": "kənˈveɪ"
+        },
+        "emotion": {
+          "pos": "n.",
+          "meaning": "情绪",
+          "ipa": "ɪˈmoʊʃn"
+        }
+      },
+      "Unit5": {
+        "care": {
+          "pos": "n./v.",
+          "meaning": "照顾",
+          "ipa": "ker"
+        },
+        "nursing": {
+          "pos": "n.",
+          "meaning": "护理",
+          "ipa": "ˈnɜːrsɪŋ"
+        },
+        "nurse": {
+          "pos": "n.",
+          "meaning": "护士",
+          "ipa": "nɜːrs"
+        },
+        "patient": {
+          "pos": "n.",
+          "meaning": "病人",
+          "ipa": "ˈpeɪʃnt"
+        },
+        "treatment": {
+          "pos": "n.",
+          "meaning": "治疗",
+          "ipa": "ˈtriːtmənt"
+        },
+        "recover": {
+          "pos": "v.",
+          "meaning": "康复",
+          "ipa": "rɪˈkʌvər"
+        },
+        "recovery": {
+          "pos": "n.",
+          "meaning": "恢复",
+          "ipa": "rɪˈkʌvəri"
+        },
+        "symptom": {
+          "pos": "n.",
+          "meaning": "症状",
+          "ipa": "ˈsɪmptəm"
+        },
+        "diagnose": {
+          "pos": "v.",
+          "meaning": "诊断",
+          "ipa": "ˈdaɪəɡnoʊz"
+        },
+        "diagnosis": {
+          "pos": "n.",
+          "meaning": "诊断结果",
+          "ipa": "ˌdaɪəɡˈnoʊsɪs"
+        },
+        "illness": {
+          "pos": "n.",
+          "meaning": "疾病",
+          "ipa": "ˈɪlnəs"
+        },
+        "disease": {
+          "pos": "n.",
+          "meaning": "病",
+          "ipa": "dɪˈziːz"
+        },
+        "prevention": {
+          "pos": "n.",
+          "meaning": "预防",
+          "ipa": "prɪˈvɛnʃn"
+        },
+        "vaccination": {
+          "pos": "n.",
+          "meaning": "疫苗接种",
+          "ipa": "ˌvæksɪˈneɪʃn"
+        },
+        "volunteer": {
+          "pos": "n./v.",
+          "meaning": "志愿者；志愿",
+          "ipa": "ˌvɑːlənˈtɪr"
+        },
+        "dedicated": {
+          "pos": "adj.",
+          "meaning": "敬业的",
+          "ipa": "ˈdɛdɪkeɪtɪd"
+        },
+        "compassion": {
+          "pos": "n.",
+          "meaning": "同情心",
+          "ipa": "kəmˈpæʃn"
+        },
+        "empathy": {
+          "pos": "n.",
+          "meaning": "同理心",
+          "ipa": "ˈɛmpəθi"
+        },
+        "caregiver": {
+          "pos": "n.",
+          "meaning": "看护者",
+          "ipa": "ˈkerɡɪvər"
+        },
+        "support": {
+          "pos": "n./v.",
+          "meaning": "支持",
+          "ipa": "səˈpɔːrt"
+        },
+        "relief": {
+          "pos": "n.",
+          "meaning": "缓解",
+          "ipa": "riˈliːf"
+        },
+        "heal": {
+          "pos": "v.",
+          "meaning": "治愈",
+          "ipa": "hiːl"
+        },
+        "well-being": {
+          "pos": "n.",
+          "meaning": "健康",
+          "ipa": "ˌwɛlˈbiːɪŋ"
+        }
+      }
+    },
+    "选修二": {
+      "Unit1": {
+        "technology": {
+          "pos": "n.",
+          "meaning": "技术",
+          "ipa": "tekˈnɑːlədʒi"
+        },
+        "innovation": {
+          "pos": "n.",
+          "meaning": "创新",
+          "ipa": "ˌɪnəˈveɪʃn"
+        },
+        "invention": {
+          "pos": "n.",
+          "meaning": "发明",
+          "ipa": "ɪnˈvenʃn"
+        },
+        "inventor": {
+          "pos": "n.",
+          "meaning": "发明家",
+          "ipa": "ɪnˈventər"
+        },
+        "revolutionize": {
+          "pos": "v.",
+          "meaning": "彻底改变",
+          "ipa": "ˌrevəˈluːʃənaɪz"
+        },
+        "automate": {
+          "pos": "v.",
+          "meaning": "自动化",
+          "ipa": "ˈɔːtəmeɪt"
+        },
+        "automation": {
+          "pos": "n.",
+          "meaning": "自动化",
+          "ipa": "ˌɔːtəˈmeɪʃn"
+        },
+        "artificial intelligence": {
+          "pos": "n.",
+          "meaning": "人工智能",
+          "ipa": "ˌɑːrtɪˈfɪʃəl ɪnˈtelɪdʒəns"
+        },
+        "AI": {
+          "pos": "n.",
+          "meaning": "人工智能",
+          "ipa": "eɪ aɪ"
+        },
+        "robotics": {
+          "pos": "n.",
+          "meaning": "机器人技术",
+          "ipa": "roʊˈbɑːtɪks"
+        },
+        "digital": {
+          "pos": "adj.",
+          "meaning": "数字的",
+          "ipa": "ˈdɪdʒɪtl"
+        },
+        "virtual": {
+          "pos": "adj.",
+          "meaning": "虚拟的",
+          "ipa": "ˈvɜːrtʃuəl"
+        },
+        "reality": {
+          "pos": "n.",
+          "meaning": "现实",
+          "ipa": "riˈæləti"
+        },
+        "virtual reality": {
+          "pos": "n.",
+          "meaning": "虚拟现实",
+          "ipa": "ˈvɜːrtʃuəl riˈæləti"
+        },
+        "augmented reality": {
+          "pos": "n.",
+          "meaning": "增强现实",
+          "ipa": "ɔːɡˈmentɪd riˈæləti"
+        },
+        "data": {
+          "pos": "n.",
+          "meaning": "数据",
+          "ipa": "ˈdeɪtə"
+        },
+        "analyze": {
+          "pos": "v.",
+          "meaning": "分析",
+          "ipa": "ˈænəlaɪz"
+        },
+        "analysis": {
+          "pos": "n.",
+          "meaning": "分析",
+          "ipa": "əˈnæləsɪs"
+        },
+        "predict": {
+          "pos": "v.",
+          "meaning": "预测",
+          "ipa": "prɪˈdɪkt"
+        },
+        "prediction": {
+          "pos": "n.",
+          "meaning": "预测",
+          "ipa": "prɪˈdɪkʃn"
+        },
+        "efficiency": {
+          "pos": "n.",
+          "meaning": "效率",
+          "ipa": "ɪˈfɪʃnsi"
+        },
+        "convenience": {
+          "pos": "n.",
+          "meaning": "便利",
+          "ipa": "kənˈviːniəns"
+        },
+        "ethical": {
+          "pos": "adj.",
+          "meaning": "道德的",
+          "ipa": "ˈeθɪkl"
+        },
+        "ethics": {
+          "pos": "n.",
+          "meaning": "伦理",
+          "ipa": "ˈeθɪks"
+        }
+      },
+      "Unit2": {
+        "sports": {
+          "pos": "n.",
+          "meaning": "体育运动",
+          "ipa": "spɔːrts"
+        },
+        "athlete": {
+          "pos": "n.",
+          "meaning": "运动员",
+          "ipa": "ˈæθliːt"
+        },
+        "amateur": {
+          "pos": "n./adj.",
+          "meaning": "业余的；业余爱好者",
+          "ipa": "ˈæmətər"
+        },
+        "professional": {
+          "pos": "n./adj.",
+          "meaning": "专业的；职业运动员",
+          "ipa": "ˌproʊfɛʃˈnæl"
+        },
+        "championship": {
+          "pos": "n.",
+          "meaning": "锦标赛",
+          "ipa": "ˈtʃæmpiənʃɪp"
+        },
+        "compete": {
+          "pos": "v.",
+          "meaning": "竞争",
+          "ipa": "kəmˈpiːt"
+        },
+        "competition": {
+          "pos": "n.",
+          "meaning": "比赛",
+          "ipa": "ˌkɑːmpəˈtɪʃn"
+        },
+        "competitor": {
+          "pos": "n.",
+          "meaning": "参赛者",
+          "ipa": "kəmˈpetɪtər"
+        },
+        "defeat": {
+          "pos": "v./n.",
+          "meaning": "击败",
+          "ipa": "dɪˈfiːt"
+        },
+        "victory": {
+          "pos": "n.",
+          "meaning": "胜利",
+          "ipa": "ˈvɪktəri"
+        },
+        "defeat": {
+          "pos": "n.",
+          "meaning": "失败",
+          "ipa": "dɪˈfiːt"
+        },
+        "medal": {
+          "pos": "n.",
+          "meaning": "奖牌",
+          "ipa": "ˈmedl"
+        },
+        "gold medal": {
+          "pos": "n.",
+          "meaning": "金牌",
+          "ipa": "ɡoʊld ˈmedl"
+        },
+        "silver medal": {
+          "pos": "n.",
+          "meaning": "银牌",
+          "ipa": "ˈsɪlvər ˈmedl"
+        },
+        "bronze medal": {
+          "pos": "n.",
+          "meaning": "铜牌",
+          "ipa": "brɑːnz ˈmedl"
+        },
+        "Olympics": {
+          "pos": "n.",
+          "meaning": "奥运会",
+          "ipa": "oʊˈlɪmpɪks"
+        },
+        "Paralympics": {
+          "pos": "n.",
+          "meaning": "残奥会",
+          "ipa": "ˌpærəˈlɪmpɪks"
+        },
+        "teamwork": {
+          "pos": "n.",
+          "meaning": "团队合作",
+          "ipa": "ˈtiːmwɜːrk"
+        },
+        "perseverance": {
+          "pos": "n.",
+          "meaning": "毅力",
+          "ipa": "ˌpɜːrsəˈvɪrəns"
+        },
+        "determination": {
+          "pos": "n.",
+          "meaning": "决心",
+          "ipa": "dɪˌtɜːrmɪˈneɪʃn"
+        },
+        "inspire": {
+          "pos": "v.",
+          "meaning": "激励",
+          "ipa": "ɪnˈspaɪər"
+        },
+        "inspiration": {
+          "pos": "n.",
+          "meaning": "鼓舞",
+          "ipa": "ˌɪnspəˈreɪʃn"
+        },
+        "role model": {
+          "pos": "n.",
+          "meaning": "榜样",
+          "ipa": "roʊl ˈmɑːdl"
+        }
+      },
+      "Unit3": {
+        "travel": {
+          "pos": "n./v.",
+          "meaning": "旅行",
+          "ipa": "ˈtrævl"
+        },
+        "destination": {
+          "pos": "n.",
+          "meaning": "目的地",
+          "ipa": "ˌdestɪˈneɪʃn"
+        },
+        "tourism": {
+          "pos": "n.",
+          "meaning": "旅游业",
+          "ipa": "ˈtʊərɪzəm"
+        },
+        "tourist": {
+          "pos": "n.",
+          "meaning": "游客",
+          "ipa": "ˈtʊərɪst"
+        },
+        "explore": {
+          "pos": "v.",
+          "meaning": "探索",
+          "ipa": "ɪkˈsplɔːr"
+        },
+        "exploration": {
+          "pos": "n.",
+          "meaning": "探索",
+          "ipa": "ˌekspləˈreɪʃn"
+        },
+        "adventure": {
+          "pos": "n.",
+          "meaning": "冒险",
+          "ipa": "ədˈventʃər"
+        },
+        "adventurer": {
+          "pos": "n.",
+          "meaning": "冒险家",
+          "ipa": "ədˈventʃərər"
+        },
+        "journey": {
+          "pos": "n.",
+          "meaning": "旅程",
+          "ipa": "ˈdʒɜːrni"
+        },
+        "voyage": {
+          "pos": "n.",
+          "meaning": "航行",
+          "ipa": "ˈvɔɪɪdʒ"
+        },
+        "route": {
+          "pos": "n.",
+          "meaning": "路线",
+          "ipa": "ruːt"
+        },
+        "scenery": {
+          "pos": "n.",
+          "meaning": "风景",
+          "ipa": "ˈsiːnəri"
+        },
+        "landscape": {
+          "pos": "n.",
+          "meaning": "景观",
+          "ipa": "ˈlændskeɪp"
+        },
+        "natural wonder": {
+          "pos": "n.",
+          "meaning": "自然奇观",
+          "ipa": "ˈnætʃərəl ˈwʌndər"
+        },
+        "cultural experience": {
+          "pos": "n.",
+          "meaning": "文化体验",
+          "ipa": "ˈkʌltʃərəl ɪkˈspɪriəns"
+        },
+        "local cuisine": {
+          "pos": "n.",
+          "meaning": "当地美食",
+          "ipa": "ˈloʊkəl kwɪˈziːn"
+        },
+        "accommodation": {
+          "pos": "n.",
+          "meaning": "住宿",
+          "ipa": "əˌkɑːməˈdeɪʃn"
+        },
+        "itinerary": {
+          "pos": "n.",
+          "meaning": "行程",
+          "ipa": "aɪˈtɪnəˌeri"
+        },
+        "sightseeing": {
+          "pos": "n.",
+          "meaning": "观光",
+          "ipa": "ˈsaɪtsiːɪŋ"
+        },
+        "eco-tourism": {
+          "pos": "n.",
+          "meaning": "生态旅游",
+          "ipa": "ˌiːkoʊ ˈtʊərɪzəm"
+        },
+        "sustainable travel": {
+          "pos": "n.",
+          "meaning": "可持续旅行",
+          "ipa": "səˈsteɪnəbl ˈtrævl"
+        }
+      },
+      "Unit4": {
+        "food": {
+          "pos": "n.",
+          "meaning": "食物",
+          "ipa": "fuːd"
+        },
+        "cuisine": {
+          "pos": "n.",
+          "meaning": "菜肴",
+          "ipa": "kwɪˈziːn"
+        },
+        "ingredient": {
+          "pos": "n.",
+          "meaning": "食材",
+          "ipa": "ɪnˈɡriːdiənt"
+        },
+        "flavor": {
+          "pos": "n.",
+          "meaning": "味道",
+          "ipa": "ˈfleɪvər"
+        },
+        "spicy": {
+          "pos": "adj.",
+          "meaning": "辛辣的",
+          "ipa": "ˈspaɪsi"
+        },
+        "sweet": {
+          "pos": "adj.",
+          "meaning": "甜的",
+          "ipa": "swiːt"
+        },
+        "sour": {
+          "pos": "adj.",
+          "meaning": "酸的",
+          "ipa": "ˈsaʊər"
+        },
+        "bitter": {
+          "pos": "adj.",
+          "meaning": "苦的",
+          "ipa": "ˈbɪtər"
+        },
+        "salty": {
+          "pos": "adj.",
+          "meaning": "咸的",
+          "ipa": "ˈsɔːlti"
+        },
+        "umami": {
+          "pos": "n.",
+          "meaning": "鲜味",
+          "ipa": "uːˈmɑːmi"
+        },
+        "nutrition": {
+          "pos": "n.",
+          "meaning": "营养",
+          "ipa": "nuˈtrɪʃn"
+        },
+        "nutrient": {
+          "pos": "n.",
+          "meaning": "营养素",
+          "ipa": "ˈnuːtriənt"
+        },
+        "balanced diet": {
+          "pos": "n.",
+          "meaning": "均衡饮食",
+          "ipa": "ˈbælənst ˈdaɪət"
+        },
+        "calorie": {
+          "pos": "n.",
+          "meaning": "卡路里",
+          "ipa": "ˈkæləri"
+        },
+        "organic": {
+          "pos": "adj.",
+          "meaning": "有机的",
+          "ipa": "ɔːrˈɡænɪk"
+        },
+        "processed food": {
+          "pos": "n.",
+          "meaning": "加工食品",
+          "ipa": "ˈprɑːsɛst fuːd"
+        },
+        "cooking method": {
+          "pos": "n.",
+          "meaning": "烹饪方法",
+          "ipa": "ˈkʊkɪŋ ˈmeθəd"
+        },
+        "grill": {
+          "pos": "v./n.",
+          "meaning": "烧烤",
+          "ipa": "ɡrɪl"
+        },
+        "steam": {
+          "pos": "v.",
+          "meaning": "蒸",
+          "ipa": "stiːm"
+        },
+        "stir-fry": {
+          "pos": "v.",
+          "meaning": "炒",
+          "ipa": "ˌstɜːr ˈfraɪ"
+        },
+        "bake": {
+          "pos": "v.",
+          "meaning": "烤",
+          "ipa": "beɪk"
+        },
+        "chef": {
+          "pos": "n.",
+          "meaning": "厨师",
+          "ipa": "ʃef"
+        },
+        "gourmet": {
+          "pos": "n./adj.",
+          "meaning": "美食家；美食的",
+          "ipa": "ɡʊərˈmeɪ"
+        }
+      },
+      "Unit5": {
+        "music": {
+          "pos": "n.",
+          "meaning": "音乐",
+          "ipa": "ˈmjuːzɪk"
+        },
+        "genre": {
+          "pos": "n.",
+          "meaning": "音乐类型",
+          "ipa": "ˈʒɑːnrə"
+        },
+        "classical": {
+          "pos": "adj.",
+          "meaning": "古典的",
+          "ipa": "ˈklæsɪkəl"
+        },
+        "jazz": {
+          "pos": "n.",
+          "meaning": "爵士乐",
+          "ipa": "dʒæz"
+        },
+        "rock": {
+          "pos": "n.",
+          "meaning": "摇滚乐",
+          "ipa": "rɑːk"
+        },
+        "pop": {
+          "pos": "n.",
+          "meaning": "流行音乐",
+          "ipa": "pɑːp"
+        },
+        "hip-hop": {
+          "pos": "n.",
+          "meaning": "嘻哈",
+          "ipa": "hɪp hɑːp"
+        },
+        "electronic music": {
+          "pos": "n.",
+          "meaning": "电子音乐",
+          "ipa": "ɪˌlekˈtrɑːnɪk ˈmjuːzɪk"
+        },
+        "instrument": {
+          "pos": "n.",
+          "meaning": "乐器",
+          "ipa": "ˈɪnstrəmənt"
+        },
+        "perform": {
+          "pos": "v.",
+          "meaning": "表演",
+          "ipa": "pərˈfɔːrm"
+        },
+        "performance": {
+          "pos": "n.",
+          "meaning": "演出",
+          "ipa": "pərˈfɔːrməns"
+        },
+        "performer": {
+          "pos": "n.",
+          "meaning": "表演者",
+          "ipa": "pərˈfɔːrmər"
+        },
+        "composer": {
+          "pos": "n.",
+          "meaning": "作曲家",
+          "ipa": "kəmˈpoʊzər"
+        },
+        "conductor": {
+          "pos": "n.",
+          "meaning": "指挥",
+          "ipa": "kənˈdʌktər"
+        },
+        "orchestra": {
+          "pos": "n.",
+          "meaning": "管弦乐队",
+          "ipa": "ˈɔːrkɪstrə"
+        },
+        "band": {
+          "pos": "n.",
+          "meaning": "乐队",
+          "ipa": "bænd"
+        },
+        "melody": {
+          "pos": "n.",
+          "meaning": "旋律",
+          "ipa": "ˈmelədi"
+        },
+        "rhythm": {
+          "pos": "n.",
+          "meaning": "节奏",
+          "ipa": "ˈrɪðəm"
+        },
+        "lyrics": {
+          "pos": "n.",
+          "meaning": "歌词",
+          "ipa": "ˈlɪrɪks"
+        },
+        "compose": {
+          "pos": "v.",
+          "meaning": "作曲",
+          "ipa": "kəmˈpoʊz"
+        },
+        "improvise": {
+          "pos": "v.",
+          "meaning": "即兴演奏",
+          "ipa": "ˈɪmprəvaɪz"
+        },
+        "audience": {
+          "pos": "n.",
+          "meaning": "观众",
+          "ipa": "ˈɔːdiəns"
+        },
+        "concert": {
+          "pos": "n.",
+          "meaning": "音乐会",
+          "ipa": "ˈkɑːnsərt"
+        }
+      }
+    },
+    "选修三": {
+      "Unit1": {
+        "nature": {
+          "pos": "n.",
+          "meaning": "自然",
+          "ipa": "ˈneɪtʃər"
+        },
+        "ecosystem": {
+          "pos": "n.",
+          "meaning": "生态系统",
+          "ipa": "ˈekəʊˌsɪstəm"
+        },
+        "biodiversity": {
+          "pos": "n.",
+          "meaning": "生物多样性",
+          "ipa": "ˌbaɪoʊdaɪˈvɜːrsəti"
+        },
+        "species": {
+          "pos": "n.",
+          "meaning": "物种",
+          "ipa": "ˈspiːʃiːz"
+        },
+        "endangered": {
+          "pos": "adj.",
+          "meaning": "濒危的",
+          "ipa": "ɪnˈdeɪndʒərd"
+        },
+        "extinct": {
+          "pos": "adj.",
+          "meaning": "灭绝的",
+          "ipa": "ɪkˈstɪŋkt"
+        },
+        "conservation": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "ˌkɑːnsərˈveɪʃn"
+        },
+        "preserve": {
+          "pos": "v.",
+          "meaning": "保护，保存",
+          "ipa": "prɪˈzɜːrv"
+        },
+        "preservation": {
+          "pos": "n.",
+          "meaning": "保护",
+          "ipa": "ˌprezərˈveɪʃn"
+        },
+        "habitat": {
+          "pos": "n.",
+          "meaning": "栖息地",
+          "ipa": "ˈhæbɪtæt"
+        },
+        "deforestation": {
+          "pos": "n.",
+          "meaning": "森林砍伐",
+          "ipa": "diːˌfɔːrɪˈsteɪʃn"
+        },
+        "reforestation": {
+          "pos": "n.",
+          "meaning": "重新造林",
+          "ipa": "riːˌfɔːrɪˈsteɪʃn"
+        },
+        "climate change": {
+          "pos": "n.",
+          "meaning": "气候变化",
+          "ipa": "ˈklaɪmət tʃeɪndʒ"
+        },
+        "global warming": {
+          "pos": "n.",
+          "meaning": "全球变暖",
+          "ipa": "ˈɡloʊbəl ˈwɔːrmɪŋ"
+        },
+        "carbon footprint": {
+          "pos": "n.",
+          "meaning": "碳足迹",
+          "ipa": "ˈkɑːrbən ˈfruːtpraɪnt"
+        },
+        "renewable energy": {
+          "pos": "n.",
+          "meaning": "可再生能源",
+          "ipa": "rɪˈnuːəbl ˈenərdʒi"
+        },
+        "solar power": {
+          "pos": "n.",
+          "meaning": "太阳能",
+          "ipa": "ˈsoʊlər ˈpaʊər"
+        },
+        "wind power": {
+          "pos": "n.",
+          "meaning": "风能",
+          "ipa": "waɪnd ˈpaʊər"
+        },
+        "sustainability": {
+          "pos": "n.",
+          "meaning": "可持续性",
+          "ipa": "səˌsteɪnəˈbɪləti"
+        },
+        "eco-friendly": {
+          "pos": "adj.",
+          "meaning": "环保的",
+          "ipa": "ˌiːkoʊ ˈfrendli"
+        },
+        "environmentalist": {
+          "pos": "n.",
+          "meaning": "环保主义者",
+          "ipa": "ɪnˌvaɪrənˈmentəlɪst"
+        }
+      },
+      "Unit2": {
+        "culture": {
+          "pos": "n.",
+          "meaning": "文化",
+          "ipa": "ˈkʌltʃər"
+        },
+        "tradition": {
+          "pos": "n.",
+          "meaning": "传统",
+          "ipa": "trəˈdɪʃn"
+        },
+        "traditional": {
+          "pos": "adj.",
+          "meaning": "传统的",
+          "ipa": "trəˈdɪʃənl"
+        },
+        "heritage": {
+          "pos": "n.",
+          "meaning": "遗产",
+          "ipa": "ˈherɪtɪdʒ"
+        },
+        "cultural heritage": {
+          "pos": "n.",
+          "meaning": "文化遗产",
+          "ipa": "ˈkʌltʃərəl ˈherɪtɪdʒ"
+        },
+        "intangible heritage": {
+          "pos": "n.",
+          "meaning": "非物质文化遗产",
+          "ipa": "ɪnˈtændʒəbl ˈherɪtɪdʒ"
+        },
+        "custom": {
+          "pos": "n.",
+          "meaning": "习俗",
+          "ipa": "ˈkʌstəm"
+        },
+        "ceremony": {
+          "pos": "n.",
+          "meaning": "仪式",
+          "ipa": "ˈserəmoʊni"
+        },
+        "ritual": {
+          "pos": "n.",
+          "meaning": "仪式，礼节",
+          "ipa": "ˈrɪtʃuəl"
+        },
+        "ancestor": {
+          "pos": "n.",
+          "meaning": "祖先",
+          "ipa": "ˈænsestər"
+        },
+        "worship": {
+          "pos": "v./n.",
+          "meaning": "崇拜，敬拜",
+          "ipa": "ˈwɜːrʃɪp"
+        },
+        "festival": {
+          "pos": "n.",
+          "meaning": "节日",
+          "ipa": "ˈfestɪvl"
+        },
+        "celebrate": {
+          "pos": "v.",
+          "meaning": "庆祝",
+          "ipa": "ˈselɪbreɪt"
+        },
+        "celebration": {
+          "pos": "n.",
+          "meaning": "庆祝活动",
+          "ipa": "ˌselɪˈbreɪʃn"
+        },
+        "symbol": {
+          "pos": "n.",
+          "meaning": "象征",
+          "ipa": "ˈsɪmbəl"
+        },
+        "symbolic": {
+          "pos": "adj.",
+          "meaning": "象征性的",
+          "ipa": "sɪmˈbɑːlɪk"
+        },
+        "belief": {
+          "pos": "n.",
+          "meaning": "信仰",
+          "ipa": "bɪˈliːf"
+        },
+        "religious": {
+          "pos": "adj.",
+          "meaning": "宗教的",
+          "ipa": "rɪˈlidʒəs"
+        },
+        "intercultural communication": {
+          "pos": "n.",
+          "meaning": "跨文化交流",
+          "ipa": "ˌɪntərˈkʌltʃərəl kəˌmjuːnɪˈkeɪʃn"
+        },
+        "tolerance": {
+          "pos": "n.",
+          "meaning": "包容",
+          "ipa": "ˈtɑːlərəns"
+        }
+      },
+      "Unit3": {
+        "career": {
+          "pos": "n.",
+          "meaning": "职业",
+          "ipa": "kəˈrɪr"
+        },
+        "profession": {
+          "pos": "n.",
+          "meaning": "专业，职业",
+          "ipa": "prəˈfeʃn"
+        },
+        "occupation": {
+          "pos": "n.",
+          "meaning": "职业",
+          "ipa": "ˌɑːkjəˈpeɪʃn"
+        },
+        "job satisfaction": {
+          "pos": "n.",
+          "meaning": "工作满意度",
+          "ipa": "dʒɑːb ˌsætɪsˈfækʃn"
+        },
+        "work-life balance": {
+          "pos": "n.",
+          "meaning": "工作与生活平衡",
+          "ipa": "wɜːrk laɪf ˈbæləns"
+        },
+        "entrepreneur": {
+          "pos": "n.",
+          "meaning": "企业家",
+          "ipa": "ˌɑːntrəprəˈnɜːr"
+        },
+        "entrepreneurship": {
+          "pos": "n.",
+          "meaning": "创业精神",
+          "ipa": "ˌɑːntrəprəˈnɜːrʃɪp"
+        },
+        "ambition": {
+          "pos": "n.",
+          "meaning": "抱负",
+          "ipa": "æmˈbɪʃn"
+        },
+        "goal": {
+          "pos": "n.",
+          "meaning": "目标",
+          "ipa": "ɡoʊl"
+        },
+        "objective": {
+          "pos": "n.",
+          "meaning": "目标",
+          "ipa": "əbˈdʒektɪv"
+        },
+        "plan": {
+          "pos": "v./n.",
+          "meaning": "计划",
+          "ipa": "plæn"
+        },
+        "strategy": {
+          "pos": "n.",
+          "meaning": "策略",
+          "ipa": "ˈstrætədʒi"
+        },
+        "resume": {
+          "pos": "n.",
+          "meaning": "简历",
+          "ipa": "reˈzuːmeɪ"
+        },
+        "CV": {
+          "pos": "n.",
+          "meaning": "简历（英式）",
+          "ipa": "siː viː"
+        },
+        "cover letter": {
+          "pos": "n.",
+          "meaning": "求职信",
+          "ipa": "ˈkʌvər ˈletər"
+        },
+        "interview": {
+          "pos": "n./v.",
+          "meaning": "面试",
+          "ipa": "ˈɪntərvjuː"
+        },
+        "recruit": {
+          "pos": "v.",
+          "meaning": "招聘",
+          "ipa": "rɪˈkruːt"
+        },
+        "recruitment": {
+          "pos": "n.",
+          "meaning": "招聘",
+          "ipa": "rɪˈkruːtmənt"
+        },
+        "qualification": {
+          "pos": "n.",
+          "meaning": "资格",
+          "ipa": "ˌkwɑːlɪfɪˈkeɪʃn"
+        },
+        "skill": {
+          "pos": "n.",
+          "meaning": "技能",
+          "ipa": "skɪl"
+        },
+        "teamwork": {
+          "pos": "n.",
+          "meaning": "团队合作",
+          "ipa": "ˈtiːmwɜːrk"
+        },
+        "leadership": {
+          "pos": "n.",
+          "meaning": "领导力",
+          "ipa": "ˈliːdərʃɪp"
+        }
+      },
+      "Unit4": {
+        "literature": {
+          "pos": "n.",
+          "meaning": "文学",
+          "ipa": "ˈlɪtrətʃər"
+        },
+        "novel": {
+          "pos": "n.",
+          "meaning": "小说",
+          "ipa": "ˈnɑːvl"
+        },
+        "poetry": {
+          "pos": "n.",
+          "meaning": "诗歌",
+          "ipa": "ˈpoʊətri"
+        },
+        "drama": {
+          "pos": "n.",
+          "meaning": "戏剧",
+          "ipa": "ˈdrɑːmə"
+        },
+        "author": {
+          "pos": "n.",
+          "meaning": "作者",
+          "ipa": "ˈɔːθər"
+        },
+        "character": {
+          "pos": "n.",
+          "meaning": "人物",
+          "ipa": "ˈkærəktər"
+        },
+        "plot": {
+          "pos": "n.",
+          "meaning": "情节",
+          "ipa": "plɑːt"
+        },
+        "theme": {
+          "pos": "n.",
+          "meaning": "主题",
+          "ipa": "θiːm"
+        },
+        "setting": {
+          "pos": "n.",
+          "meaning": "背景",
+          "ipa": "ˈsetɪŋ"
+        },
+        "narrator": {
+          "pos": "n.",
+          "meaning": "叙述者",
+          "ipa": "nəˈreɪtər"
+        },
+        "narrative": {
+          "pos": "n.",
+          "meaning": "叙事",
+          "ipa": "ˈnærətɪv"
+        },
+        "genre": {
+          "pos": "n.",
+          "meaning": "体裁",
+          "ipa": "ˈʒɑːnrə"
+        },
+        "fiction": {
+          "pos": "n.",
+          "meaning": "小说，虚构作品",
+          "ipa": "ˈfɪkʃn"
+        },
+        "non-fiction": {
+          "pos": "n.",
+          "meaning": "非虚构作品",
+          "ipa": "ˌnɑːn ˈfɪkʃn"
+        },
+        "classic": {
+          "pos": "n./adj.",
+          "meaning": "经典；经典的",
+          "ipa": "ˈklæsɪk"
+        },
+        "critic": {
+          "pos": "n.",
+          "meaning": "评论家",
+          "ipa": "ˈkrɪtɪk"
+        },
+        "criticism": {
+          "pos": "n.",
+          "meaning": "批评",
+          "ipa": "ˈkrɪtɪˌsɪzəm"
+        },
+        "interpret": {
+          "pos": "v.",
+          "meaning": "解读",
+          "ipa": "ɪnˈtɜːrprət"
+        },
+        "interpretation": {
+          "pos": "n.",
+          "meaning": "解释",
+          "ipa": "ɪnˌtɜːrprəˈteɪʃn"
+        },
+        "appreciate": {
+          "pos": "v.",
+          "meaning": "欣赏",
+          "ipa": "əˈpriːʃieɪt"
+        },
+        "literary": {
+          "pos": "adj.",
+          "meaning": "文学的",
+          "ipa": "ˈlɪtreri"
+        }
+      },
+      "Unit5": {
+        "space": {
+          "pos": "n.",
+          "meaning": "太空",
+          "ipa": "speɪs"
+        },
+        "universe": {
+          "pos": "n.",
+          "meaning": "宇宙",
+          "ipa": "ˈjuːnɪvɜːrs"
+        },
+        "galaxy": {
+          "pos": "n.",
+          "meaning": "星系",
+          "ipa": "ˈɡæləksi"
+        },
+        "solar system": {
+          "pos": "n.",
+          "meaning": "太阳系",
+          "ipa": "ˈsoʊlər ˈsɪstəm"
+        },
+        "planet": {
+          "pos": "n.",
+          "meaning": "行星",
+          "ipa": "ˈplænɪt"
+        },
+        "orbit": {
+          "pos": "n./v.",
+          "meaning": "轨道；绕轨道运行",
+          "ipa": "ˈɔːrbɪt"
+        },
+        "gravity": {
+          "pos": "n.",
+          "meaning": "重力",
+          "ipa": "ˈɡrævəti"
+        },
+        "astronaut": {
+          "pos": "n.",
+          "meaning": "宇航员",
+          "ipa": "ˈæstrənɔːt"
+        },
+        "cosmonaut": {
+          "pos": "n.",
+          "meaning": "航天员（俄）",
+          "ipa": "ˈkɑːzmənoʊt"
+        },
+        "mission": {
+          "pos": "n.",
+          "meaning": "任务",
+          "ipa": "ˈmɪʃn"
+        },
+        "launch": {
+          "pos": "v./n.",
+          "meaning": "发射",
+          "ipa": "lɔːntʃ"
+        },
+        "rocket": {
+          "pos": "n.",
+          "meaning": "火箭",
+          "ipa": "ˈrɑːkɪt"
+        },
+        "satellite": {
+          "pos": "n.",
+          "meaning": "卫星",
+          "ipa": "ˈsætəlaɪt"
+        },
+        "probe": {
+          "pos": "n.",
+          "meaning": "探测器",
+          "ipa": "proʊb"
+        },
+        "exploration": {
+          "pos": "n.",
+          "meaning": "探索",
+          "ipa": "ˌekspləˈreɪʃn"
+        },
+        "discover": {
+          "pos": "v.",
+          "meaning": "发现",
+          "ipa": "dɪˈskʌvər"
+        },
+        "discovery": {
+          "pos": "n.",
+          "meaning": "发现",
+          "ipa": "dɪˈskʌvəri"
+        },
+        "alien": {
+          "pos": "n./adj.",
+          "meaning": "外星人；陌生的",
+          "ipa": "ˈeɪliən"
+        },
+        "extraterrestrial": {
+          "pos": "adj.",
+          "meaning": "地球以外的",
+          "ipa": "ˌekstrəˌterəˈstriəl"
+        },
+        "telescope": {
+          "pos": "n.",
+          "meaning": "望远镜",
+          "ipa": "ˈtelɪskoʊp"
+        },
+        "observatory": {
+          "pos": "n.",
+          "meaning": "天文台",
+          "ipa": "əˈbɜːrvətɔːri"
+        },
+        "black hole": {
+          "pos": "n.",
+          "meaning": "黑洞",
+          "ipa": "blæk hoʊl"
+        }
+      }
+    }
+  },
+  "高三": {
+    "选修四": {
+      "Unit1": {
+        "art": {
+          "pos": "n.",
+          "meaning": "艺术",
+          "ipa": "ɑːrt"
+        },
+        "artist": {
+          "pos": "n.",
+          "meaning": "艺术家",
+          "ipa": "ˈɑːrtɪst"
+        },
+        "gallery": {
+          "pos": "n.",
+          "meaning": "美术馆",
+          "ipa": "ˈɡæləri"
+        },
+        "exhibition": {
+          "pos": "n.",
+          "meaning": "展览",
+          "ipa": "ˌɛɡzɪˈbɪʃən"
+        },
+        "display": {
+          "pos": "n./v.",
+          "meaning": "展示",
+          "ipa": "dɪˈspleɪ"
+        },
+        "sculpture": {
+          "pos": "n.",
+          "meaning": "雕塑",
+          "ipa": "ˈskʌlptʃər"
+        },
+        "painting": {
+          "pos": "n.",
+          "meaning": "绘画",
+          "ipa": "ˈpeɪntɪŋ"
+        },
+        "portrait": {
+          "pos": "n.",
+          "meaning": "肖像",
+          "ipa": "ˈpɔːrtrɪt"
+        },
+        "landscape": {
+          "pos": "n.",
+          "meaning": "风景画",
+          "ipa": "ˈlændskeɪp"
+        },
+        "abstract": {
+          "pos": "adj./n.",
+          "meaning": "抽象的；摘要",
+          "ipa": "ˈæbstrækt"
+        },
+        "realism": {
+          "pos": "n.",
+          "meaning": "现实主义",
+          "ipa": "ˈriːəlɪzəm"
+        },
+        "impressionism": {
+          "pos": "n.",
+          "meaning": "印象派",
+          "ipa": "ɪmˈpreʃənɪzəm"
+        },
+        "expressionism": {
+          "pos": "n.",
+          "meaning": "表现主义",
+          "ipa": "ɪkˈspreʃənɪzəm"
+        },
+        "masterpiece": {
+          "pos": "n.",
+          "meaning": "杰作",
+          "ipa": "ˈmæstərpiːs"
+        },
+        "inspire": {
+          "pos": "v.",
+          "meaning": "启发，激励",
+          "ipa": "ɪnˈspaɪər"
+        },
+        "inspiration": {
+          "pos": "n.",
+          "meaning": "灵感",
+          "ipa": "ˌɪnspəˈreɪʃn"
+        },
+        "creative": {
+          "pos": "adj.",
+          "meaning": "有创造力的",
+          "ipa": "kriˈeɪtɪv"
+        },
+        "creativity": {
+          "pos": "n.",
+          "meaning": "创造力",
+          "ipa": "ˌkriːeɪˈtɪvəti"
+        },
+        "aesthetic": {
+          "pos": "adj./n.",
+          "meaning": "审美的；美学",
+          "ipa": "esˈθetɪk"
+        },
+        "appreciation": {
+          "pos": "n.",
+          "meaning": "欣赏",
+          "ipa": "əˌpriːʃiˈeɪʃn"
+        }
+      },
+      "Unit2": {
+        "health": {
+          "pos": "n.",
+          "meaning": "健康",
+          "ipa": "helθ"
+        },
+        "wellness": {
+          "pos": "n.",
+          "meaning": "健康状态",
+          "ipa": "ˈwelnes"
+        },
+        "mental health": {
+          "pos": "n.",
+          "meaning": "心理健康",
+          "ipa": "ˈmentl helθ"
+        },
+        "physical health": {
+          "pos": "n.",
+          "meaning": "身体健康",
+          "ipa": "ˈfɪzɪkl helθ"
+        },
+        "emotional balance": {
+          "pos": "n.",
+          "meaning": "情绪平衡",
+          "ipa": "ɪˈmoʊʃənl ˈbæləns"
+        },
+        "stress": {
+          "pos": "n./v.",
+          "meaning": "压力",
+          "ipa": "stres"
+        },
+        "anxiety": {
+          "pos": "n.",
+          "meaning": "焦虑",
+          "ipa": "æŋˈzaɪəti"
+        },
+        "depression": {
+          "pos": "n.",
+          "meaning": "抑郁",
+          "ipa": "dɪˈpreʃn"
+        },
+        "counseling": {
+          "pos": "n.",
+          "meaning": "咨询",
+          "ipa": "ˈkaʊnsəlɪŋ"
+        },
+        "therapist": {
+          "pos": "n.",
+          "meaning": "治疗师",
+          "ipa": "ˈθerəpɪst"
+        },
+        "therapy": {
+          "pos": "n.",
+          "meaning": "治疗",
+          "ipa": "ˈθerəpi"
+        },
+        "mindfulness": {
+          "pos": "n.",
+          "meaning": "正念",
+          "ipa": "ˈmaɪndfəlnəs"
+        },
+        "meditation": {
+          "pos": "n.",
+          "meaning": "冥想",
+          "ipa": "ˌmedɪˈteɪʃn"
+        },
+        "resilience": {
+          "pos": "n.",
+          "meaning": "心理韧性",
+          "ipa": "rɪˈzɪliəns"
+        },
+        "coping strategy": {
+          "pos": "n.",
+          "meaning": "应对策略",
+          "ipa": "ˈkoʊpɪŋ ˈstrætədʒi"
+        },
+        "support system": {
+          "pos": "n.",
+          "meaning": "支持系统",
+          "ipa": "səˈpɔːrt ˈsɪstəm"
+        },
+        "lifestyle": {
+          "pos": "n.",
+          "meaning": "生活方式",
+          "ipa": "ˈlaɪfˌstaɪl"
+        },
+        "habit": {
+          "pos": "n.",
+          "meaning": "习惯",
+          "ipa": "ˈhæbɪt"
+        },
+        "addiction": {
+          "pos": "n.",
+          "meaning": "成瘾",
+          "ipa": "əˈdɪkʃn"
+        },
+        "recovery": {
+          "pos": "n.",
+          "meaning": "康复",
+          "ipa": "rɪˈkʌvəri"
+        }
+      },
+      "Unit3": {
+        "technology": {
+          "pos": "n.",
+          "meaning": "技术",
+          "ipa": "tekˈnɑːlədʒi"
+        },
+        "innovation": {
+          "pos": "n.",
+          "meaning": "创新",
+          "ipa": "ˌɪnəˈveɪʃn"
+        },
+        "invention": {
+          "pos": "n.",
+          "meaning": "发明",
+          "ipa": "ɪnˈvenʃn"
+        },
+        "inventor": {
+          "pos": "n.",
+          "meaning": "发明家",
+          "ipa": "ɪnˈventər"
+        },
+        "digital": {
+          "pos": "adj.",
+          "meaning": "数字的",
+          "ipa": "ˈdɪdʒɪtl"
+        },
+        "virtual": {
+          "pos": "adj.",
+          "meaning": "虚拟的",
+          "ipa": "ˈvɜːrtʃuəl"
+        },
+        "reality": {
+          "pos": "n.",
+          "meaning": "现实",
+          "ipa": "riˈæləti"
+        },
+        "virtual reality": {
+          "pos": "n.",
+          "meaning": "虚拟现实",
+          "ipa": "ˈvɜːrtʃuəl riˈæləti"
+        },
+        "artificial intelligence": {
+          "pos": "n.",
+          "meaning": "人工智能",
+          "ipa": "ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns"
+        },
+        "AI": {
+          "pos": "n.",
+          "meaning": "人工智能",
+          "ipa": "eɪ aɪ"
+        },
+        "robotics": {
+          "pos": "n.",
+          "meaning": "机器人技术",
+          "ipa": "roʊˈbɑːtɪks"
+        },
+        "automation": {
+          "pos": "n.",
+          "meaning": "自动化",
+          "ipa": "ˌɔːtəˈmeɪʃn"
+        },
+        "data": {
+          "pos": "n.",
+          "meaning": "数据",
+          "ipa": "ˈdeɪtə"
+        },
+        "cybersecurity": {
+          "pos": "n.",
+          "meaning": "网络安全",
+          "ipa": "ˌsaɪbər sɪˈkjʊːrəti"
+        },
+        "algorithm": {
+          "pos": "n.",
+          "meaning": "算法",
+          "ipa": "ˈælɡərɪðəm"
+        },
+        "coding": {
+          "pos": "n.",
+          "meaning": "编程",
+          "ipa": "ˈkoʊdɪŋ"
+        },
+        "software": {
+          "pos": "n.",
+          "meaning": "软件",
+          "ipa": "ˈsɒftweər"
+        },
+        "hardware": {
+          "pos": "n.",
+          "meaning": "硬件",
+          "ipa": "ˈhɑːrdwer"
+        },
+        "impact": {
+          "pos": "n./v.",
+          "meaning": "影响",
+          "ipa": "ˈɪmpækt"
+        },
+        "ethics": {
+          "pos": "n.",
+          "meaning": "伦理",
+          "ipa": "ˈeθɪks"
+        }
+      },
+      "Unit4": {
+        "globalization": {
+          "pos": "n.",
+          "meaning": "全球化",
+          "ipa": "ˌɡloʊbələˈzeɪʃn"
+        },
+        "interdependence": {
+          "pos": "n.",
+          "meaning": "相互依赖",
+          "ipa": "ˌɪntərdɪˈpendəns"
+        },
+        "multicultural": {
+          "pos": "adj.",
+          "meaning": "多元文化的",
+          "ipa": "ˌmʌltiˈkʌltʃərəl"
+        },
+        "diversity": {
+          "pos": "n.",
+          "meaning": "多样性",
+          "ipa": "daɪˈvɜːrsəti"
+        },
+        "tolerance": {
+          "pos": "n.",
+          "meaning": "包容",
+          "ipa": "ˈtɑːlərəns"
+        },
+        "equality": {
+          "pos": "n.",
+          "meaning": "平等",
+          "ipa": "ɪˈkwɑːləti"
+        },
+        "justice": {
+          "pos": "n.",
+          "meaning": "正义",
+          "ipa": "ˈdʒʌstɪs"
+        },
+        "human rights": {
+          "pos": "n.",
+          "meaning": "人权",
+          "ipa": "ˈhjuːmən raɪts"
+        },
+        "poverty": {
+          "pos": "n.",
+          "meaning": "贫困",
+          "ipa": "ˈpɑːvərti"
+        },
+        "inequality": {
+          "pos": "n.",
+          "meaning": "不平等",
+          "ipa": "ˌɪnɪˈkwɑːləti"
+        },
+        "sustainable development": {
+          "pos": "n.",
+          "meaning": "可持续发展",
+          "ipa": "səˌsteɪnəbl dɪˈveləpmənt"
+        },
+        "UN": {
+          "pos": "n.",
+          "meaning": "联合国",
+          "ipa": "juː en"
+        },
+        "NGO": {
+          "pos": "n.",
+          "meaning": "非政府组织",
+          "ipa": "en dʒi oʊ"
+        },
+        "volunteer": {
+          "pos": "n./v.",
+          "meaning": "志愿者；志愿做",
+          "ipa": "ˌvɑːlənˈtɪr"
+        },
+        "community service": {
+          "pos": "n.",
+          "meaning": "社区服务",
+          "ipa": "kəˈmjuːnəti ˈsɜːrvɪs"
+        },
+        "activism": {
+          "pos": "n.",
+          "meaning": "行动主义",
+          "ipa": "ˈæktɪvɪzəm"
+        },
+        "campaign": {
+          "pos": "n.",
+          "meaning": "运动",
+          "ipa": "kæmˈpeɪn"
+        },
+        "awareness": {
+          "pos": "n.",
+          "meaning": "意识",
+          "ipa": "əˈwerəs"
+        },
+        "responsibility": {
+          "pos": "n.",
+          "meaning": "责任感",
+          "ipa": "rɪˌspɑːnsəˈbɪləti"
+        },
+        "citizenship": {
+          "pos": "n.",
+          "meaning": "公民身份",
+          "ipa": "ˈsɪtɪzənʃɪp"
+        }
+      },
+      "Unit5": {
+        "language": {
+          "pos": "n.",
+          "meaning": "语言",
+          "ipa": "ˈlæŋɡwɪdʒ"
+        },
+        "linguistics": {
+          "pos": "n.",
+          "meaning": "语言学",
+          "ipa": "lɪŋˈɡwɪstɪks"
+        },
+        "dialect": {
+          "pos": "n.",
+          "meaning": "方言",
+          "ipa": "ˈdaɪəlekt"
+        },
+        "accent": {
+          "pos": "n.",
+          "meaning": "口音",
+          "ipa": "ˈæksent"
+        },
+        "bilingual": {
+          "pos": "adj.",
+          "meaning": "双语的",
+          "ipa": "ˌbaɪˈlɪŋɡwəl"
+        },
+        "multilingual": {
+          "pos": "adj.",
+          "meaning": "多语言的",
+          "ipa": "ˌmʌltiˈlɪŋɡwəl"
+        },
+        "translation": {
+          "pos": "n.",
+          "meaning": "翻译",
+          "ipa": "trænsˈleɪʃn"
+        },
+        "interpreter": {
+          "pos": "n.",
+          "meaning": "口译员",
+          "ipa": "ɪnˈtɜːrprətər"
+        },
+        "communication": {
+          "pos": "n.",
+          "meaning": "交流",
+          "ipa": "kəˌmjuːnɪˈkeɪʃn"
+        },
+        "barrier": {
+          "pos": "n.",
+          "meaning": "障碍",
+          "ipa": "ˈbæriər"
+        },
+        "misunderstanding": {
+          "pos": "n.",
+          "meaning": "误解",
+          "ipa": "ˌmɪsʌndərˈstændɪŋ"
+        },
+        "clash": {
+          "pos": "n./v.",
+          "meaning": "冲突",
+          "ipa": "klæʃ"
+        },
+        "adaptation": {
+          "pos": "n.",
+          "meaning": "适应",
+          "ipa": "ˌædæpˈteɪʃn"
+        },
+        "immigrant": {
+          "pos": "n.",
+          "meaning": "移民",
+          "ipa": "ˈɪmɪɡrənt"
+        },
+        "integration": {
+          "pos": "n.",
+          "meaning": "融合",
+          "ipa": "ˌɪntəˈɡreɪʃn"
+        },
+        "identity": {
+          "pos": "n.",
+          "meaning": "身份",
+          "ipa": "aɪˈdentəti"
+        },
+        "belonging": {
+          "pos": "n.",
+          "meaning": "归属感",
+          "ipa": "bɪˈlɔːŋɪŋ"
+        },
+        "cultural identity": {
+          "pos": "n.",
+          "meaning": "文化认同",
+          "ipa": "ˈkʌltʃərəl aɪˈdentəti"
+        },
+        "global citizen": {
+          "pos": "n.",
+          "meaning": "全球公民",
+          "ipa": "ˈɡloʊbəl ˈsɪtɪzn"
+        },
+        "empathy": {
+          "pos": "n.",
+          "meaning": "同理心",
+          "ipa": "ˈempəθi"
+        }
+      }
+    }
+  }
+}
+
